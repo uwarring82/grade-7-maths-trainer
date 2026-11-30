@@ -7,7 +7,7 @@ Diese Übersicht sammelt Forschung zum Mathematiklernen, die für die Weiterentw
 ## Wie die Übersicht entstanden ist
 
 - **Auswahl.** Gesucht wurde gezielt nach Meta-Analysen, randomisierten Feldstudien und Entwicklungsforschung zu zehn Themen, die sich aus den bisherigen Reviews ergeben haben. Bevorzugt wurden Arbeiten zur Mathematik, zur Klassenstufe 7 und zu Prozenten. Es ist keine systematische Übersichtsarbeit.
-- **Prüftiefe.** Die erste Recherche stützte sich auf Zusammenfassungen und Herausgeberangaben. Für den Nachtrag wurden im Volltext die Methoden und Ergebnisstellen zu Lösungsbeispielen (Barbieri et al.), zum verteilten Üben (Barzagar Nazari & Ebersbach) und zu „reduziert um/auf“ (Pöhler, Prediger & Weinert) geprüft. Für Rohrer et al. wurden Versuchsplan und Testaufgaben im Autorenmanuskript nachgesehen. Die übrigen Nachweise sind mit ihrer jeweiligen Prüftiefe gekennzeichnet.
+- **Prüftiefe.** Die erste Recherche stützte sich auf Zusammenfassungen und Herausgeberangaben. Für den Nachtrag wurden im Volltext die Methoden und Ergebnisstellen zu Lösungsbeispielen (Barbieri et al.), zum verteilten Üben (Barzagar Nazari & Ebersbach) und zu „reduziert um/auf“ (Pöhler, Prediger & Weinert) geprüft. Für Rohrer et al. wurden Versuchsplan und Testaufgaben im Autorenmanuskript nachgesehen. Wo im Verzeichnis nur Abstract, Verlagsbeschreibung oder bibliografischer Nachweis steht, wurde der Volltext für diese Übersicht nicht geprüft.
 - **Reichweite.** Die Befunde gelten für die untersuchten Aufgaben, Gruppen und Vergleiche. Die Vorschläge für den Prototyp und die Beobachtungsfragen sind daraus abgeleitete Entwurfsentscheidungen.
 
 - Effektstärken stehen so da, wie die Quellen sie berichten. Sie stammen aus unterschiedlichen Vergleichen und sind untereinander nicht vergleichbar.
@@ -16,8 +16,8 @@ Diese Übersicht sammelt Forschung zum Mathematiklernen, die für die Weiterentw
 
 | Nr. | Folgerung | Abschnitt | Sicherheit |
 | --- | --- | --- | --- |
-| 1 | Aufgaben früherer Stationen in spätere Stationen mischen, nicht erst in Station 8. | 7 | hoch (Feldstudie in Klasse 7) |
-| 2 | Nach einem erfolglosen Korrekturversuch den nächsten Rechenschritt erklären. Im Mittel hatten reine Richtig-Falsch-Meldungen einen kleinen Effekt. | 6 | hoch (Meta-Analyse) |
+| 1 | Aufgaben früherer Stationen in spätere Stationen mischen, nicht erst in Station 8. | 7 | hoch für die untersuchte Anordnung in Klasse 7. Die Wirkung eingestreuter Prozentaufgaben bleibt offen. |
+| 2 | Nach einem erfolglosen Korrekturversuch den nächsten Rechenschritt erklären. Der mittlere Effekt reiner Richtig-Falsch-Meldungen lag nahe null (0,05), bei erklärender Rückmeldung lag er bei 0,49. | 6 | hoch (Meta-Analyse) |
 | 3 | Kurzerklärungen und Beispiele innerhalb jeder Station schrittweise ausblenden. | 3 | mittel bis hoch |
 | 4 | Den Streifen als Werkzeug führen, an dem Kinder selbst handeln, und die Fachwörter Schritt für Schritt an ihm aufbauen. | 1, 2 | hoch für die untersuchte Unterrichtseinheit mit Lehrkraft |
 | 5 | Gezielte Erklärfragen mit Satzanfängen erproben. Wie viele davon sinnvoll sind, bleibt offen. | 4 | mittel, Befunde uneinheitlich |
@@ -45,7 +45,7 @@ Diese Übersicht sammelt Forschung zum Mathematiklernen, die für die Weiterentw
 
 **Befund.** Der sprachliche Lernpfad führt in mehreren Stufen von den Vorerfahrungen der Kinder zu den Wörtern, die sie zum Denken und Sprechen über Prozente brauchen. Eine Untersuchung mit 250 Jugendlichen (13–15 Jahre, Deutschland und Schweiz) und eine zweite mit 308 Siebtklässlern vergleichen Textaufgaben, Rechenaufgaben und bildliche Darstellungen. Welche Form leichter fällt, hängt auch vom Aufgabentyp ab. Die Studie mit 308 Lernenden fand insgesamt nur geringe Formatunterschiede.
 
-**„Auf“ und „um“ im Originaltest.** In zwei Rückwärtsaufgaben waren jeweils der bezahlte Preis und ein Prozentsatz gegeben. Bei der Jeans bezeichneten 80 % den verbleibenden Preis, beim Kleid 40 % den Rabatt. Von 250 Jugendlichen wählten 40 % für die beiden Aufgaben unterschiedliche mathematische Ansätze. Nur 14 % der Gesamtgruppe ordneten beide Aufgaben dem richtigen Typ zu. Tabelle 4 betrifft die Wahl des Ansatzes. Ein richtiger Endpreis oder eine bestimmte Ursache für einen Fehler lässt sich daraus allein nicht ablesen. Bei der Aufschlüsselung nach Sprachkompetenz vertauschen Tabelle und Begleittext zwei Gruppenangaben. Hier werden nur die übereinstimmenden Gesamtwerte verwendet. [Tagungsband, S. 333 und 337, Tabellen 1 und 4](https://erme.site/wp-content/uploads/2021/06/CERME9_Proceedings_2015.pdf#page=357)
+**„Auf“ und „um“ im Originaltest.** In zwei Rückwärtsaufgaben waren jeweils der bezahlte Preis und ein Prozentsatz gegeben. Bei der Jeans bezeichneten 80 % den verbleibenden Preis, beim Kleid 40 % den Rabatt. Bei 40 % der 250 Jugendlichen war am Ansatz erkennbar, dass sie zwei verschiedene Aufgabentypen sahen. 14 % der Gesamtgruppe bestimmten beide Typen richtig. Bei 59 % war keine Unterscheidung erkennbar. Darin sind 14 % der Gesamtgruppe enthalten, die beide Aufgaben unbearbeitet ließen. Das sind die gerundeten Angaben aus Tabelle 4. Tabelle 4 betrifft die Wahl des Ansatzes. Ein richtiger Endpreis oder eine bestimmte Ursache für einen Fehler lässt sich daraus allein nicht ablesen. Bei der Aufschlüsselung nach Sprachkompetenz vertauschen Tabelle und Begleittext zwei Gruppenangaben. Hier werden nur die übereinstimmenden Gesamtwerte verwendet. [Tabelle 1, S. 333](https://erme.site/wp-content/uploads/2021/06/CERME9_Proceedings_2015.pdf#page=353) · [Tabelle 4, S. 337 (PDF-Seite 357)](https://erme.site/wp-content/uploads/2021/06/CERME9_Proceedings_2015.pdf#page=357) · [Einzelbeitrag bei HAL](https://hal.science/hal-01281856)
 
 **Quellen.** Pöhler & Prediger (2015); Pöhler, Prediger & Weinert (2015); Pöhler, George, Prediger & Weinert (2017).
 
@@ -54,14 +54,14 @@ Diese Übersicht sammelt Forschung zum Mathematiklernen, die für die Weiterentw
 **Für die Werkstatt.**
 
 - „um" und „auf" sind Lerngegenstand und nicht nur Prüfstein. Ein kleiner Sprachspeicher, der am Streifen zeigt, welches Stück „um" und welches „auf" meint, passt zum Unterrichtsmaterial.
-- Kontexte nicht aus Sorge vor Leselast streichen. Bei komplexeren Aufgaben kann der Kontext helfen. Eine falsche Rechnung kann sowohl auf das Textverständnis als auch auf die Wahl der Bezugsgröße zurückgehen. In der Pilotbeobachtung erst den Ansatz festhalten, dann das Rechenergebnis.
+- Kontexte nicht aus Sorge vor Leselast streichen. Bei komplexeren Aufgaben kann der Kontext helfen. Eine falsche Rechnung kann sowohl auf das Textverständnis als auch auf die Wahl der Bezugsgröße zurückgehen. Die beobachtende Person kann einen spontan geäußerten Rechenweg festhalten, etwa wenn ein Kind zuerst den Rabatt in Euro berechnet. Wie sich die Prozentangabe anschließend bei allen erfragen lässt, beschreibt Abschnitt 5.
 - Dies stützt die geplante Sprachprüfung durch eine Lehrkraft.
 
 **Grenzen.** Die Teststudien messen Schwierigkeit, nicht Lernzuwachs.
 
 ## 3. Lösungsbeispiele und ihr Ausblenden
 
-**Befund.** Barbieri et al. ermitteln aus 55 Studien mit 181 Effektstärken einen mittleren Vorteil für Lösungsbeispiele in Mathematik (Hedges’ g = 0,48). In der Moderatoranalyse fielen die Vorteile bei ausschließlich korrekten Beispielen größer aus. Bei Beispielen mit Selbsterklärungsauftrag war der Vorteil gegenüber der jeweiligen Vergleichsbedingung kleiner (β = −0,24, SE = 0,11, p = 0,042). Dieser Koeffizient vergleicht Studienbedingungen. Er misst weder den Schaden einer einzelnen Frage noch die Wirkung der 13 Begründungsfelder der Werkstatt. [Volltext der Autorengruppe, Tabelle 2](https://www.danamillercotto.com/uploads/4/7/7/2/47725475/barbieri_et_al__2023__we_meta-analysis.pdf)
+**Befund.** Barbieri et al. ermitteln aus 55 Studien mit 181 Effektstärken einen mittleren Vorteil für Lösungsbeispiele in Mathematik (Hedges’ g = 0,48). In der Moderatoranalyse fielen die Vorteile bei ausschließlich korrekten Beispielen größer aus. Bei Beispielen mit Selbsterklärungsauftrag war der Vorteil gegenüber der jeweiligen Vergleichsbedingung kleiner (β = −0,24, SE = 0,11, p = 0,042). 124 der 181 Effektstärken (rund 69 %) stammen aus Bedingungen ohne Erklärungsauftrag. Der Moderatorvergleich beschreibt einen Zusammenhang über Studienbedingungen hinweg. Ob eine bestimmte Frage das Lernen fördert oder behindert, lässt sich daraus allein nicht ableiten. [Volltext der Autorengruppe, Tabelle 2](https://www.danamillercotto.com/uploads/4/7/7/2/47725475/barbieri_et_al__2023__we_meta-analysis.pdf)
 
 Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständiges Beispiel, dann immer mehr Schritte selbst) dem starren Wechsel von Beispiel und Aufgabe überlegen ist, wobei das Weglassen der letzten Schritte zuerst günstiger war. Hilfen, die Anfängern nützen, können Fortgeschrittenen schaden.
 
@@ -88,7 +88,7 @@ Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständi
 **Für die Werkstatt.**
 
 - Das freie Textfeld ist die am wenigsten gestützte Form. Besser sind Satzanfänge oder eine Auswahl von Begründungen, wie in Station 8, Aufgabe 3.
-- Im Pilot an einzelnen Stellen einen Satzanfang anbieten, etwa „100 % sind hier …, weil …“. Beobachten, ob das Kind damit die Bezugsgröße erläutert. Die Zahl der Pflichtstellen lässt sich aus diesen Studien nicht ableiten.
+- Nach Abgabe der ersten Antwort könnte eine Preisaufgabe fragen „Welche Größe entspricht hier 100 %?“ Zur Auswahl stehen „alter Preis“, „neuer Preis“ oder „Rabatt“. Für „Ich denke das, weil …“ bleibt Platz für eigene Worte. Der Lernzettel könnte die gewählte Bezugsgröße und die freie Begründung getrennt ausweisen. Die Auswahl lässt sich automatisch prüfen, die Begründung liest die beobachtende Person. Die Zahl der Pflichtstellen lässt sich aus diesen Studien nicht ableiten.
 - Die Empfehlung „erklären, warum der verbreitete Fehler falsch ist" passt genau zu den Zwischenfragen bei „um" und „auf".
 
 ## 5. Erst probieren oder erst erklären?
@@ -102,7 +102,7 @@ Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständi
 
 **Für die Werkstatt.**
 
-- Die Lampenaufgabe ist ein kontrastierender Fall, und die Zwischenfragen setzen an der Antwort des Kindes an. Das begründet einen Versuch mit eingeklappter Erklärung. Ob die Kinder dabei Restanteil und Rabatt unterscheiden, lässt sich in der Sitzung beobachten.
+- Bei den beiden Lampen sollte der Prototyp zuerst beide Endpreise erfassen und den Erstversuch festhalten. Vor der ersten Rückmeldung beantworten alle Kinder anschließend dieselbe Frage. „Wie viel Prozent des alten Preises zahlst du bei A, wie viel bei B?“ Anschließend können die Zwischenfragen an die ersten Preise anknüpfen. Die spätere Prozentangabe zeigt, wie das Kind den Preisanteil zu diesem Zeitpunkt deutet. Es kann den ursprünglichen Preisvergleich auch korrekt über den Rabatt in Euro gelöst haben.
 - Für Verfahrensübungen (Zinsen für Tage, Winkel) spricht mehr für „erst erklären".
 - Für die Reihenfolge von Kurzerklärung und Aufgabentext in den Stationen 1 bis 7 gibt die Literatur keine eindeutige Antwort. Das ist eine gute Frage für die Erprobung: dieselbe Aufgabe einmal mit Erklärung davor, einmal danach.
 
@@ -116,7 +116,7 @@ Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständi
 
 **Für die Werkstatt.**
 
-- „Prüfe das Feld …“ lokalisiert zusätzlich den Fehler. Bei einem erneuten Fehlversuch sollte die Rückmeldung erklären, was die Zahl im Kontext bedeutet. Ob ein Kind diese Hilfe braucht, zeigt sein nächster Versuch.
+- Bei mehreren Antwortfeldern kann „Prüfe das Feld …“ eingrenzen, wo der Fehler liegt. Bei 12 der 42 Stations- und Wiedersehensaufgaben hat die Aufgabe nur ein Antwortfeld (Prototyp 2026.11.30-150110 MEZ). Dort teilt die bloße Feldbenennung nur mit, dass die Antwort falsch war. Bei einem erneuten Fehlversuch sollte die Rückmeldung erklären, was die Zahl im Kontext bedeutet. Ob ein Kind diese Hilfe braucht, zeigt sein nächster Versuch.
 - Eine Zwischenfrage kann eine passende Erklärung vorbereiten. Die Zahlen 0,49, 0,32 und 0,05 sind Gruppenmittel aus anderen Lernumgebungen. Sie erlauben keine Rangfolge für die konkreten Dialoge der Werkstatt.
 - Der Lernzettel kann der Lehrkraft zeigen, wo sie nachfragen kann. Der Beitrag dieses Bestandteils zum Lernerfolg wurde in der Feldstudie nicht isoliert.
 
@@ -127,15 +127,24 @@ Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständi
 **Befund.**
 - **Vermischen.** In einer vorab registrierten Feldstudie mit 54 siebten Klassen bearbeiteten alle dieselben Aufgaben, nur anders angeordnet. Die Gruppe mit überwiegend vermischten Aufgaben erreichte in einem unangekündigten Test rund einen Monat nach dem gemeinsamen Wiederholungsblatt 61 % gegenüber 38 % (d = 0,83). Die Lehrkräfte berichteten, dass vermischtes Üben länger dauert.
 - **Abrufen.** Eine Übersicht über 50 Experimente in Schulen und Hochschulen findet in 57 % der Fälle mittlere bis große Vorteile.
-- **Verteilen.** Eine verbreitete Übersicht stuft Selbsttests und verteiltes Üben als besonders nützlich ein. Für Mathematik in der Schule sind die Befunde gemischt: Barzagar Nazari & Ebersbach untersuchten insgesamt 213 Kinder, darunter 118 Siebtklässler. Diese übten Wahrscheinlichkeitsrechnung und Baumdiagramme in drei gleich langen Übungssätzen an einem Tag oder verteilt auf drei aufeinanderfolgende Tage. Nach einer Woche lagen die mittleren Testleistungen bei 51 % (verteilt) und 44 % (geballt), nach sechs Wochen bei 51 % und 45 %. Beide 95-%-Glaubwürdigkeitsintervalle für den modellierten Gruppenunterschied schließen null ein. Für ein langsameres Vergessen zwischen den Tests fanden die Autorinnen keine Evidenz. Den Unterschied nach sechs Wochen untersuchten sie in einem zusätzlichen Modell. In Klasse 3 zeigte sich ein Vorteil nur nach einer Woche. [Originalarbeit, Abschnitt 3.2 und Tabelle 2](https://onlinelibrary.wiley.com/doi/10.1002/acp.3485) Eine zweite Arbeit derselben Gruppe findet für mathematische Verfahren keinen robusten Effekt.
+- **Verteilen.** In der Studie von Barzagar Nazari & Ebersbach (*Applied Cognitive Psychology*) übten 118 Siebtklässler Wahrscheinlichkeitsrechnung und Baumdiagramme. Beide Gruppen bearbeiteten dieselben drei Übungssätze, entweder am selben Tag oder an drei aufeinanderfolgenden Tagen. Für die beiden Nachtests berichtet Tabelle 2 die Gruppenmittel. Abschnitt 3.2 beschreibt die bayesschen Regressionen, jeweils unter Berücksichtigung der Leistung im ersten Übungssatz.
 
-**Quellen.** Rohrer, Dedrick, Hartwig & Cheung (2020); Agarwal, Nunes & Blunt (2021); Dunlosky et al. (2013); Barzagar Nazari & Ebersbach (2019); Ebersbach & Barzagar Nazari (2020).
+| Nachtest in Klasse 7 | Mittlere Testleistung, verteilt / geballt | Geschätzter Vorteil in Testpunkten, Mittelwert und 95-%-Glaubwürdigkeitsintervall | Evidenzverhältnis für einen positiven Effekt |
+| --- | --- | --- | --- |
+| Nach einer Woche | 51 % / 44 % | +0,93 [−0,18 bis +2,06] | 18 : 1 |
+| Nach sechs Wochen | 51 % / 45 % | +0,79 [−0,35 bis +1,94] | 10 : 1 |
+
+Die Autorinnen werten die Verhältnisse als deutliche Evidenz für einen Vorteil zu beiden Zeitpunkten. Ihr gerichteter Vergleich fragt, wie viel wahrscheinlicher ein positiver als ein null oder negativ ausfallender Effekt im Modell ist. Das zweiseitige Intervall beschreibt die Unsicherheit über die **Größe** des Vorteils. Bei beiden Nachtests umfasst es auch kleine negative Werte. Der direkte Gruppenvergleich nach sechs Wochen war eine Zusatzanalyse. Für ein langsameres Vergessen zwischen den Tests lieferte das Modell der Leistungsänderung keine Evidenz (Evidenzverhältnis 0,6). [Originalarbeit, Tabelle 2 und Abschnitt 3.2](https://onlinelibrary.wiley.com/doi/10.1002/acp.3485) · [Dieselben Ergebnisse in der Dissertation, Kapitel II, S. 42–44 (PDF ab Seite 46)](https://d-nb.info/1177741938/34#page=46)
+
+Eine weitere Studie derselben Autorinnen (*Trends in Neuroscience and Education*) untersuchte 81 Siebtklässler. Nach zwei Wochen fanden sie keine Evidenz für einen Gruppenunterschied, nach sechs Wochen deutliche Evidenz für einen Vorteil des verteilten Übens. Dass besonders Lernende im mittleren Leistungsbereich profitierten, stammt aus einer explorativen Analyse. Für andere mathematische Verfahren fanden Ebersbach & Barzagar Nazari (2020) keinen robusten Vorteil. [Studie mit 81 Lernenden](https://doi.org/10.1016/j.tine.2019.100122) · [Vergleichsstudie zu mathematischen Verfahren](https://doi.org/10.3389/fpsyg.2020.00811)
+
+**Quellen.** Rohrer, Dedrick, Hartwig & Cheung (2020); Agarwal, Nunes & Blunt (2021); Dunlosky et al. (2013); Barzagar Nazari & Ebersbach (beide Studien von 2019); Ebersbach & Barzagar Nazari (2020).
 
 **Für die Werkstatt.**
 
 - Das ist der am besten belegte und am wenigsten umgesetzte Punkt. Derzeit übt jede Station einen Aufgabentyp am Stück. Erst Station 8 mischt.
 - Vorschlag: In jeder Station ab der zweiten ein bis zwei Aufgaben aus früheren Stationen einstreuen, ohne Titel, der die Station verrät. Die Kinder müssen dann erkennen, welche der drei Grundaufgaben vorliegt. Genau das ist der Fehler mit der Bezugsgröße aus den Unterrichtsblättern.
-- Für den Pilot einen Wiedersehenstermin nach etwa einer Woche vereinbaren und den tatsächlichen Abstand notieren. In der Studie war eine Woche ein Testzeitpunkt. Ob dies der beste Übungsabstand für Prozente ist, bleibt offen.
+- Für den Pilot das Wiedersehen nach etwa einer Woche vereinbaren und den tatsächlichen Abstand notieren. Als Anhaltspunkt für das Behalten zählt je Aufgabe der erste Versuch vor jeder Hilfe. Öffnet das Kind vorher eine Erklärung, wird der Versuch als gestützt gekennzeichnet. Hinweise und weitere Versuche dienen dem Weiterüben. Die Studie untersuchte eine Woche als Testzeitpunkt. Den günstigsten Übungsabstand für Prozentaufgaben lässt sie offen.
 
 **Grenzen.** Rohrer et al. prüften vier Aufgabentypen zu Graphen, Ungleichungen, Termen und Kreisen. Die acht Übungsblätter erstreckten sich im Mittel über 103 Tage, danach folgten ein gemeinsames Wiederholungsblatt und im Mittel 33 Tage später der Test. Der Unterschied von 23 Prozentpunkten gilt für diese Anordnung. Eine einzelne eingestreute Prozentaufgabe pro Station ist eine Pilotidee. [Autorenmanuskript, Abschnitte „Timeline“ und „Worksheets“](https://files.eric.ed.gov/fulltext/ED595322.pdf)
 
@@ -167,7 +176,7 @@ Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständi
 
 Drei Empfehlungen aus den Reviews auf PR #2 sind nach dieser Recherche zu berichtigen oder einzuschränken:
 
-1. **„Beim ersten Fehler nur das Feld nennen" (N5).** Das bewahrt die Möglichkeit, den Fehler selbst zu korrigieren. Die Feldmarkierung enthält bereits mehr Information als die reine Meldung „falsch“ aus der Meta-Analyse (Abschnitt 6). Die jetzige Lösung mit Hinweis ab dem zweiten Fehler ist ein vertretbarer Kompromiss. Wo eine Zwischenfrage möglich ist, sollte sie sofort kommen.
+1. **„Beim ersten Fehler nur das Feld nennen" (N5).** Das bewahrt die Möglichkeit, den Fehler selbst zu korrigieren. Wie viel Hilfe die Feldmarkierung gibt, hängt von der Zahl der Antwortfelder ab. Bei nur einem Feld liefert sie keine zusätzliche Ortsinformation (Abschnitt 6). Die jetzige Lösung mit Hinweis ab dem zweiten Fehler ist ein vertretbarer Kompromiss. Wo eine Zwischenfrage möglich ist, sollte sie sofort kommen.
 2. **Pflicht zur Erklärung an 13 Stellen (B2).** Gestützte Begründungen sind für den Pilot plausibel. Erklärungen zu fremden Lösungsbeispielen und Begründungen des eigenen Wegs sollten getrennt beobachtet werden. Die optimale Häufigkeit bleibt offen (Abschnitte 3 und 4).
 3. **Aufgaben mit fehlerhaften Lösungen.** Die Befunde sind uneinheitlich (Abschnitt 3). Sie sollten nicht als gesichert wirksam behandelt werden.
 
@@ -177,7 +186,7 @@ Unverändert bleibt die Empfehlung, Erklärungen in den Stationen auszublenden (
 
 1. Lesen die Kinder die Kurzerklärung, bevor sie rechnen, oder überspringen sie sie?
 2. Erkennen Kinder in einer vermischten Aufgabe, welche Größe gesucht ist, wenn kein Stationstitel hilft?
-3. Schreiben Kinder ohne erwachsene Person eine Erklärung, wenn Satzanfänge angeboten werden?
+3. Welche Bezugsgröße wählt das Kind nach Abgabe des Preises, und wie begründet es die Auswahl in eigenen Worten?
 4. Korrigieren Kinder nach „Prüfe das Feld …" sinnvoll, oder raten sie?
 5. Wählt das Kind bei zwei einzeln gestellten „um“- und „auf“-Aufgaben jeweils den passenden Ansatz? Stimmen auch die Endpreise? Dieselben Beobachtungen beim Wiedersehen mit neuen Zahlen festhalten.
 
@@ -190,7 +199,7 @@ Unverändert bleibt die Empfehlung, Erklärungen in den Stationen auszublenden (
 | Prediger et al. (2025), *How to enable teachers to enhance all students’ understanding of percentages?* | Zeitschriftenabstract geprüft. In der quasi-experimentellen Studie mit 51 Lehrkräften und ihren siebten Klassen lagen beide Materialgruppen über der Kontrollgruppe. Ein zusätzlicher Workshop brachte keinen nachweisbaren Mehrertrag bei den Lernenden, ging aber mit weniger Ausstiegen der Lehrkräfte einher. [Zeitschrift](https://doi.org/10.29333/iejme/15899) |
 | Hattie & Timperley (2007), *The Power of Feedback* | Verlagsabstract und Modellübersicht geprüft. Für die Gestaltung einer Hilfe ist entscheidend, welche Information sie für den nächsten Arbeitsschritt gibt. [Verlagsseite](https://doi.org/10.3102/003465430298487) |
 | Black & Wiliam (1998), *Assessment and Classroom Learning* | Abstract und Einleitung im Artikel geprüft. Der Lernzettel kann zur formativen Beurteilung beitragen, wenn eine Lehrkraft oder ein Kind die Information für den nächsten Lernschritt verwendet. [Artikelkopie der University of Glasgow](https://www.gla.ac.uk/t4/learningandteaching/files/PGCTHE/BlackandWiliam1998.pdf) |
-| Kultusministerkonferenz (2022), *Bildungsstandards für das Fach Mathematik. Erster Schulabschluss und Mittlerer Schulabschluss* | Das Originaldokument nennt den Prozentstreifen ausdrücklich als Beispiel für eine vorstellungsbasierte Prozent- und Zinsrechnung. Die Standards beschreiben Ziele für die Abschlüsse. Die konkrete Zuordnung zu Klasse 7 richtet sich nach dem Lehrplan. [KMK, Abschnitt „Zahl und Operation“](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-ESA-MSA-Mathe.pdf) |
+| Kultusministerkonferenz (2022), *Bildungsstandards für das Fach Mathematik. Erster Schulabschluss und Mittlerer Schulabschluss* | Beschlussfassung vom 23.06.2022, redaktionelle Korrektur vom 13.04.2023, aktualisiert am 18.06.2026. Das Originaldokument nennt den Prozentstreifen ausdrücklich als Beispiel für eine vorstellungsbasierte Prozent- und Zinsrechnung. Die Standards beschreiben Ziele für die Abschlüsse. Die konkrete Zuordnung zu Klasse 7 richtet sich nach dem Lehrplan. [KMK, Abschnitt „Zahl und Operation“](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-ESA-MSA-Mathe.pdf) |
 
 Die siebte Position der ursprünglichen Leseliste betraf die Klassenstufe 7 bei Barzagar Nazari & Ebersbach. Die Zahlen stehen jetzt direkt in Abschnitt 7.
 
@@ -201,7 +210,8 @@ Die siebte Position der ursprünglichen Leseliste betraf die Klassenstufe 7 bei 
 | Agarwal, P. K., Nunes, L. D. & Blunt, J. R. (2021). Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms. *Educational Psychology Review.* https://doi.org/10.1007/s10648-021-09595-9 | Verlagsseite, Projektseite der Autorinnen |
 | Ashman, G., Kalyuga, S. & Sweller, J. (2020). Problem-solving or explicit instruction: Which should go first when element interactivity is high? *Educational Psychology Review, 32*(1), 229–247. https://doi.org/10.1007/s10648-019-09500-5 | Verlagsseite |
 | Barbieri, C. A., Miller-Cotto, D., Clerjuste, S. N. & Chawla, K. (2023). A meta-analysis of the worked examples effect on mathematics performance. *Educational Psychology Review, 35*, 11. https://doi.org/10.1007/s10648-023-09745-1 | Volltext der Autorengruppe, Gesamtmodell und Moderatoranalyse in Abschnitt 3 dieser Übersicht verlinkt |
-| Barzagar Nazari, K. & Ebersbach, M. (2019). Distributing mathematical practice of third and seventh graders: Applicability of the spacing effect in the classroom. *Applied Cognitive Psychology, 33*(2), 288–298. https://doi.org/10.1002/acp.3485 | Wiley-Volltext, Methoden und Ergebnisse für Klasse 7 |
+| Barzagar Nazari, K. & Ebersbach, M. (2019). Distributing mathematical practice of third and seventh graders: Applicability of the spacing effect in the classroom. *Applied Cognitive Psychology, 33*(2), 288–298. https://doi.org/10.1002/acp.3485 | Wiley-Volltext, Tabelle 2 und Abschnitt 3.2. Zweiter Zugang über die Dissertation in Abschnitt 7 |
+| Barzagar Nazari, K. & Ebersbach, M. (2019). Distributed practice in mathematics: Recommendable especially for students on a medium performance level? *Trends in Neuroscience and Education, 17*, 100122. https://doi.org/10.1016/j.tine.2019.100122 | Verlagsabstract und Ergebnisteil im Manuskript der Erstautorin, Kapitel III ihrer Dissertation |
 | Booth, J. L., Lange, K. E., Koedinger, K. R. & Newton, K. J. (2013). Using example problems to improve student learning in algebra: Differentiating between correct and incorrect examples. *Learning and Instruction, 25*, 24–34. | Bibliografischer Nachweis mit Zusammenfassung |
 | Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest, 14*(1), 4–58. https://doi.org/10.1177/1529100612453266 | Seite der Association for Psychological Science |
 | Ebersbach, M. & Barzagar Nazari, K. (2020). No robust effect of distributed practice on the short- and long-term retention of mathematical procedures. *Frontiers in Psychology, 11*, 811. https://doi.org/10.3389/fpsyg.2020.00811 | PubMed Central |
