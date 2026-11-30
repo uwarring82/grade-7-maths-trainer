@@ -4,6 +4,8 @@
 
 Die [Startrunde](https://uwarring82.github.io/grade-7-maths-trainer/#startrunde/1) beginnt mit einer Schätzung am Balken. Es folgen der Kurzcheck, die fünf Preisaufgaben aus Station 5, der Tank und der Museumsbesuch. Für die erste begleitete Sitzung sind rund 30–40 Minuten vorgesehen. Unter dem Stationsüberblick können Kinder eine Aufgabe überspringen. Der Lernzettel unterscheidet übersprungene Schritte von geöffneten und noch nicht erreichten Schritten. „Startrunde fortsetzen“ führt zum ersten ungelösten Schritt. Sobald alle neun gelöst sind, führt die Startseite direkt zum Lernzettel. Bei geteilten Geräten den Lernzettel bei Bedarf sichern und vor dem Wechsel zum nächsten Kind löschen.
 
+In den sieben Themenstationen gibt es nach einer Kurzerklärung jeweils eine freiwillige leichte Aufgabe mit runden Zahlen. In der Startrunde sind sie bei der Balkenschätzung und bei der dritten Aufgabe der Preisstation erreichbar. Sie geben eigene Rückmeldung und zählen nicht als gelöster Hauptschritt.
+
 Die acht Stationen enthalten 38 Aufgaben zur Prozent- und Zinsrechnung. Beim Wiedersehen folgen vier weitere Aufgaben mit neuen Situationen und Zahlen. Die Aufgaben sind neu verfasst. Die einzelne HTML-Datei lässt sich auch herunterladen und offline im Browser öffnen. [HTML-Datei](docs/index.html)
 
 | Station | Lernziele |

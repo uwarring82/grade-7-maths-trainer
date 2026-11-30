@@ -292,6 +292,25 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
     expect(page.locator("tr", has_text="Einen Anteil schätzen")).to_contain_text("in Arbeit")
     reset()
 
+    for route, expected in [("startrunde/1", 30), ("station/2/1", 40),
+                            ("station/3/1", 20), ("station/4/1", 180),
+                            ("startrunde/5", 40), ("station/6/1", 20), ("station/7/1", 5)]:
+        visit(route)
+        page.locator("#warmup summary").tap()
+        field = page.locator("#warm-answer")
+        field.fill("999")
+        page.locator("#warm-form button").tap()
+        expect(page.locator("#warm-feedback")).to_contain_text("Versuche es noch einmal")
+        field.fill(str(expected))
+        field.press("Enter")
+        expect(page.locator("#warm-feedback")).to_contain_text("Das stimmt")
+        page.reload()
+        expect(field).to_have_value(str(expected))
+        expect(page.locator("#warm-feedback")).to_contain_text("Das stimmt")
+        assert not page.locator("#msg .ok").count()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    reset()
+
     blocked = browser.new_context()
     blocked.add_init_script("Object.defineProperty(window, 'sessionStorage', {get() {throw new Error('blocked')}})")
     no_store = blocked.new_page()
