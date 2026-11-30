@@ -12,7 +12,7 @@
 .mini-lesson .bar{max-width:300px;height:22px}
 .mini-lesson .scale{max-width:300px}
 .mini-lesson .pie{width:70px;height:70px}
-</style></head><body><header><div class="identity"><a class="brand" href="#"><b>%</b> Prozentwerkstatt</a><small class="release">Version <time id="release-version" datetime="2026-11-30T15:03:49Z">2026.11.30-160349 MEZ</time></small></div><a class="button right quiet" href="#bilanz">Mein Lernzettel</a></header><main id="app" class="wrap"></main><footer>Mathematik · Klasse 7 · Diese Sitzung läuft auf deinem Gerät. <span id="storage-note">Dein Lernzettel bleibt beim Neuladen in diesem Tab erhalten.</span></footer><script>
+button[hidden]{display:none}</style></head><body><header><div class="identity"><a class="brand" href="#"><b>%</b> Prozentwerkstatt</a><small class="release">Version <time id="release-version" datetime="2026-11-30T15:17:56Z">2026.11.30-161756 MEZ</time></small></div><a class="button right quiet" href="#bilanz">Mein Lernzettel</a></header><main id="app" class="wrap"></main><footer>Mathematik · Klasse 7 · Diese Sitzung läuft auf deinem Gerät. <span id="storage-note">Dein Lernzettel bleibt beim Neuladen in diesem Tab erhalten.</span></footer><script>
 // Numeric fields accept German decimals and fractions. Choices use the same options for every learner.
 const num=(label,value,unit='',tolerance=0)=>({label,value,unit,tolerance});
 const choose=(label,options,value)=>({label,options,value});
@@ -161,7 +161,7 @@ function protectWork(){
  queueMicrotask(()=>{
   saveQueued=false;
   if(storageAvailable){
-   try{sessionStorage.setItem(storageKey,JSON.stringify([...ledger].filter(([,r])=>hasWork(r))));return}
+   try{sessionStorage.setItem(storageKey,JSON.stringify([...ledger].filter(([,r])=>r.roundState||hasWork(r))));return}
    catch{storageFallback()}
   }
   window.addEventListener('beforeunload',warnBeforeLeaving);
@@ -210,10 +210,18 @@ function record(i,j){
 function band(p,n,alt){return '<div role="img" aria-label="'+esc(alt)+'" class="bar" style="--step:'+100/n+'%"><i style="width:'+p+'%"></i><em></em></div><div class="scale"><span>0 %</span><span>100 %</span></div>'}
 const startRound=[[0,0],[-1,0],[4,0],[4,1],[4,2],[4,3],[4,4],[7,2],[7,4]];
 function roundLink(step){return step<startRound.length?'#startrunde/'+(step+1):'#bilanz'}
+function roundProgress(){
+ const records=startRound.map(([i,j])=>ledger.get(key(i,j)));
+ const next=records.findIndex(r=>!r?.done);
+ const solved=records.filter(r=>r?.done).length;
+ const started=records.some(r=>r?.roundState);
+ return {next,solved,started};
+}
 function home(){
- const unfinished=startRound.findIndex(([i,j])=>!ledger.get(key(i,j))?.done);
- const start=unfinished<0?0:unfinished;
- app.innerHTML='<div class="hero"><div><div class="kicker">Mathematik · Klasse 7</div><h1>Prozentwerkstatt</h1><p>Beginne mit einer Schätzung am Balken. Danach geht es um Busplätze, Preise und einen Wassertank. Du kannst dir bei jeder Aufgabe Hilfe holen.</p><div class="actions">'+btn(roundLink(start),start?'Startrunde fortsetzen →':'Startrunde beginnen →')+btn('#kurzcheck','Direkt zum Kurzcheck',true)+'</div><small>9 Aufgaben · etwa 30–40 Minuten · Pausen sind möglich</small></div><section class="lab"><h2>Probier den Streifen aus</h2><p>Vier von acht Teilen sind die Hälfte. Was passiert, wenn du mehr Teile markierst?</p><div class="controls"><label for="den">Gleich große Teile</label><select id="den">'+[2,3,4,5,6,8,9,10,12,15,16,20,21,24,25,50,100].map(n=>'<option '+(n===8?'selected':'')+'>'+n+'</option>').join('')+'</select></div><div id="labPic"></div><label for="fill">Markierte Teile</label><input id="fill" type="range" min="0" max="8" value="4"><div class="big" id="labVal" aria-live="polite"></div></section></div><h2>Stationen</h2><div class="grid">'+stations.map((s,i)=>'<a class="tile" href="'+url(i,0)+'"><small>'+s.tasks.length+' Aufgaben</small><h3>'+esc(s.title)+'</h3><span>Öffnen →</span></a>').join('')+'</div>';
+ const {next,solved,started}=roundProgress();
+ const roundButton=next===-1?btn('#bilanz','Startrunde abgeschlossen · Zum Lernzettel →'):
+  btn(roundLink(next),started||solved?'Startrunde fortsetzen →':'Startrunde beginnen →');
+ app.innerHTML='<div class="hero"><div><div class="kicker">Mathematik · Klasse 7</div><h1>Prozentwerkstatt</h1><p>Beginne mit einer Schätzung am Balken. Danach geht es um Busplätze, Preise und einen Wassertank. Du kannst dir bei jeder Aufgabe Hilfe holen.</p><div class="actions">'+roundButton+btn('#kurzcheck','Direkt zum Kurzcheck',true)+'</div><small>9 Aufgaben · etwa 30–40 Minuten · Pausen sind möglich</small></div><section class="lab"><h2>Probier den Streifen aus</h2><p>Vier von acht Teilen sind die Hälfte. Was passiert, wenn du mehr Teile markierst?</p><div class="controls"><label for="den">Gleich große Teile</label><select id="den">'+[2,3,4,5,6,8,9,10,12,15,16,20,21,24,25,50,100].map(n=>'<option '+(n===8?'selected':'')+'>'+n+'</option>').join('')+'</select></div><div id="labPic"></div><label for="fill">Markierte Teile</label><input id="fill" type="range" min="0" max="8" value="4"><div class="big" id="labVal" aria-live="polite"></div></section></div><h2>Stationen</h2><div class="grid">'+stations.map((s,i)=>'<a class="tile" href="'+url(i,0)+'"><small>'+s.tasks.length+' Aufgaben</small><h3>'+esc(s.title)+'</h3><span>Öffnen →</span></a>').join('')+'</div>';
  const den=document.querySelector('#den'),fill=document.querySelector('#fill');
  function change(){const d=+den.value;fill.max=d;const a=+fill.value;document.querySelector('#labPic').innerHTML=band(100*a/d,d,a+' von '+d+' Teilen');const exact=(100*a/d).toFixed(2);document.querySelector('#labVal').textContent=a+'/'+d+(Math.abs(+exact-100*a/d)<1e-9?' = ':' ≈ ')+fmt(+exact)+' %'}
  den.onchange=change;fill.oninput=change;change();
@@ -270,11 +278,26 @@ function helpUsed(i,j,r){
 }
 function task(i,j,step=null){
  const isGate=i===-1,s=questionSet(i),t=s.tasks[j],r=record(i,j);
+ if(step!==null&&!r.roundState){r.roundState='opened';protectWork()}
  const guide=guideFor(t,i);
  const visual=t.visual?.kind==='double'?doubleScale(['0 %','25 %','50 %','75 %','100 %'],['0 GB','16 GB','?','?','64 GB'],25):i===1&&j===1?doubleScale(['0 %','25 %','50 %','75 %','100 %'],['0 GB','?','?','?','56 GB'],75):t.visual?.kind==='strip'?band(t.visual.percent,t.visual.parts,t.visual.alt):t.visual?.kind==='pie'?'<div role="img" aria-label="'+esc(t.visual.alt)+'" class="pie" style="--sweep:'+t.visual.percent+'%"></div>':'';
- app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a> / '+esc(s.title)+'</div><div class="taskhead"><div class="kicker">'+(step!==null?'Startrunde · '+(step+1)+' von '+startRound.length:isGate?'Einstieg':'Aufgabe '+(j+1)+' von '+s.tasks.length)+'</div><h1 style="font-size:clamp(32px,4vw,49px)">'+esc(t.title)+'</h1></div><div class="work"><section class="card"><p class="prompt">'+esc(t.prompt)+'</p>'+visual+lessonBox(t.lesson,explanationOnRequest(i,j))+'<form id="solve"><div class="fields">'+inputs(t,r)+'</div><div class="reason-box"><label for="reason">'+esc(guide[0])+(t.askReason?'':' (freiwillig)')+'</label><textarea id="reason" rows="2">'+esc(r.reason)+'</textarea>'+(t.askReason?'<label><input id="oral" type="checkbox" '+(r.oral?'checked':'')+'> Ich habe meinen Weg laut erklärt.</label>':'')+'</div><div class="actions"><button>Antwort prüfen</button><button type="button" class="quiet" id="hint">Ich bin unsicher</button></div></form><div id="msg" aria-live="polite"></div><div id="help"></div><div id="next"></div></section><aside class="panel"><h3>'+esc(s.title)+'</h3><details id="example"><summary>Überblick zur Station</summary><p>'+esc(s.intro)+'</p><strong>'+esc(s.example)+'</strong></details>'+(step!==null?'<div class="actions">'+btn(roundLink(step+1),step+1===startRound.length?'Zum Lernzettel':'Aufgabe überspringen',true)+'</div>':!isGate?'<h3 class="mt">Aufgaben</h3><nav class="navtask">'+s.tasks.map((_,k)=>'<a aria-label="Aufgabe '+(k+1)+'" '+(k===j?'aria-current="step"':'')+' href="'+url(i,k)+'">'+(k+1)+(ledger.get(key(i,k))?.done?' ✓':'')+'</a>').join('')+'</nav>':'')+'</aside></div>';
+ app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a> / '+esc(s.title)+'</div><div class="taskhead"><div class="kicker">'+(step!==null?'Startrunde · '+(step+1)+' von '+startRound.length:isGate?'Einstieg':'Aufgabe '+(j+1)+' von '+s.tasks.length)+'</div><h1 style="font-size:clamp(32px,4vw,49px)">'+esc(t.title)+'</h1></div><div class="work"><section class="card"><p class="prompt">'+esc(t.prompt)+'</p>'+visual+lessonBox(t.lesson,explanationOnRequest(i,j))+'<form id="solve"><div class="fields">'+inputs(t,r)+'</div><div class="reason-box"><label for="reason">'+esc(guide[0])+(t.askReason?'':' (freiwillig)')+'</label><textarea id="reason" rows="2">'+esc(r.reason)+'</textarea>'+(t.askReason?'<label><input id="oral" type="checkbox" '+(r.oral?'checked':'')+'> Ich habe meinen Weg laut erklärt.</label>':'')+'</div><div class="actions"><button>Antwort prüfen</button><button type="button" class="quiet" id="hint">Ich bin unsicher</button></div></form><div id="msg" aria-live="polite"></div><div id="help"></div><div id="next"></div></section><aside class="panel"><h3>'+esc(s.title)+'</h3><details id="example"><summary>Überblick zur Station</summary><p>'+esc(s.intro)+'</p><strong>'+esc(s.example)+'</strong></details>'+(step!==null?'<div class="actions">'+'<button type="button" class="quiet" id="skip-step">Aufgabe überspringen</button>'+'</div>':!isGate?'<h3 class="mt">Aufgaben</h3><nav class="navtask">'+s.tasks.map((_,k)=>'<a aria-label="Aufgabe '+(k+1)+'" '+(k===j?'aria-current="step"':'')+' href="'+url(i,k)+'">'+(k+1)+(ledger.get(key(i,k))?.done?' ✓':'')+'</a>').join('')+'</nav>':'')+'</aside></div>';
  const el=id=>document.getElementById(id);
- function save(){protectWork();const vals=t.fields.map((_,k)=>el('a'+k).value);r.values=vals;r.reason=el('reason').value;r.oral=!!el('oral')?.checked}
+ const skip=el('skip-step');
+ if(skip){
+  skip.hidden=r.done;
+  skip.onclick=()=>{
+   r.roundState='skipped';
+   protectWork();
+   location.hash=roundLink(step+1);
+  };
+ }
+ function resumeWork(){
+  if(r.roundState==='skipped'){r.roundState='opened';protectWork()}
+ }
+ el('solve').addEventListener('input',resumeWork);
+ el('help').addEventListener('input',resumeWork);
+ function save(){resumeWork();protectWork();const vals=t.fields.map((_,k)=>el('a'+k).value);r.values=vals;r.reason=el('reason').value;r.oral=!!el('oral')?.checked}
  function support(label){protectWork();if(!r.support.includes(label))r.support.push(label)}
  t.fields.forEach((f,k)=>{el('a'+k).oninput=()=>{save();if(f.angle){el('angleNumber').value=r.values[k];document.querySelector('output').value=r.values[k]+'°';el('angle').style.setProperty('--sweep',r.values[k]+'deg')}if(f.draw){el('percentNumber').value=r.values[k];document.querySelector('output').value=r.values[k]+' %';el('drawn').innerHTML=band(+r.values[k],5,'Markierter Anteil '+r.values[k]+' %')}}});el('reason').oninput=save;
  if(el('percentNumber')){
@@ -296,11 +319,12 @@ function task(i,j,step=null){
  }
  el('next').innerHTML='<div class="actions">'+(isGate?btn((r.outcome==='selbstständig'?url(7,1):url(0,0)),r.outcome==='selbstständig'?'Zu den gemischten Aufgaben →':'Mit den Grundlagen üben →'):j+1<s.tasks.length?btn(url(i,j+1),'Nächste Aufgabe →'):i>=0&&i+1<stations.length?btn(url(i+1,0),'Nächste Station →'):btn('#bilanz','Zum Lernzettel →'))+btn('#bilanz','Lernzettel',true)+'</div>'}
  function showSolution(){support('Lösung gesehen');r.revealed=true;message(esc(t.solution));onward()}
- function showHint(){delete r.pending;delete r.probeDraft;support('Hinweis');el('help').innerHTML='<div class="note">'+esc(t.hint)+reverseStrip(i,j)+'</div><button class="quiet" id="solution">Lösungsweg ansehen</button>';el('solution').onclick=showSolution}
+ function showHint(){delete r.pending;delete r.probeDraft;support('Hinweis');el('help').innerHTML='<div class="note">'+esc(t.hint)+reverseStrip(i,j)+'</div><button class="quiet" id="solution">Lösungsweg ansehen</button>';el('solution').onclick=()=>{resumeWork();showSolution()}}
  const taskExample=el('task-example');
- taskExample.ontoggle=()=>{if(taskExample.open)support('Aufgabenbeispiel')};
- el('hint').onclick=showHint;el('example').ontoggle=()=>{if(el('example')?.open)support('Stationsüberblick')};
+ taskExample.ontoggle=()=>{if(taskExample.open){resumeWork();support('Aufgabenbeispiel')}};
+ el('hint').onclick=()=>{resumeWork();showHint()};el('example').ontoggle=()=>{if(el('example')?.open){resumeWork();support('Stationsüberblick')}};
  function success(){
+ if(skip)skip.hidden=true;
  message('<strong>Das stimmt.</strong> '+esc(t.solution),true);
  if(r.reason.trim()||r.oral){
   el('help').innerHTML='<div class="feed"><strong>Vergleiche deinen Weg mit der Lösung.</strong>'+guide.slice(1).map((label,k)=>'<label for="ref'+k+'">'+esc(label)+'</label><select id="ref'+k+'"><option value="">Selbst einschätzen</option><option>ja</option><option>teilweise</option><option>noch nicht</option></select>').join('')+'</div>';
@@ -350,7 +374,7 @@ function task(i,j,step=null){
   showProbe(question);
  }else{
   el('help').replaceChildren();
-  message(invalid.length?'Prüfe das Feld „'+esc(invalid.join('“, „'))+'“.':'Prüfe das Verhältnis deiner beiden Angaben.');
+  message(invalid.length?(invalid.length===1?'Prüfe das Feld „':'Prüfe die Felder „')+esc(invalid.join('“, „'))+'“.':'Prüfe das Verhältnis deiner beiden Angaben.');
   if(r.attempts>1)showHint();
  }
  }
@@ -377,7 +401,22 @@ function diagnosis(i,j,v){
  return {prompt:'Wie hoch ist der Rabatt für A in Euro?',key:24,explain:'Drei Zehntel von 80 € ergeben 24 € Rabatt.'};
 }
 function summary(){
- const rows=[...ledger.entries()].filter(([,r])=>hasWork(r));
+ const rows=[...ledger.entries()].filter(([,r])=>r.roundState||hasWork(r));
+ const {next,solved,started}=roundProgress();
+ let roundSummary='';
+ if(started||solved){
+  const status=next===-1?'Startrunde abgeschlossen': 'Startrunde';
+  roundSummary='<section aria-label="Startrunde"><p><strong>'+status+' · '+solved+' von '+startRound.length+' gelöst</strong></p>';
+  if(next!==-1){
+   const unopened=startRound.flatMap(([i,j],n)=>{
+    const r=ledger.get(key(i,j));
+    return r&&(r.roundState||hasWork(r))?[]:[n+1];
+   });
+   if(started&&unopened.length)roundSummary+='<p>Noch offen und in der Runde nicht geöffnet: '+unopened.join(', ')+'.</p>';
+   roundSummary+='<div class="actions noprint">'+btn(roundLink(next),'Startrunde fortsetzen · Schritt '+(next+1)+' →')+'</div>';
+  }
+  roundSummary+='</section>';
+ }
  const line=v=>'<br><small>'+esc(v)+'</small>';
  const body=rows.map(([id,r])=>{
   const [i,j]=id.split(':').map(Number),t=questionSet(i).tasks[j],guide=guideFor(t,i);
@@ -385,11 +424,12 @@ function summary(){
   const reflections=(r.checklist||[]).map((answer,k)=>answer?line('Selbsteinschätzung: '+guide[k+1]+' '+answer):'').join('');
   const probes=(r.probes||[]).map(p=>line(p.prompt+' → '+p.answer+' ('+(p.match?'richtig':'erneut prüfen')+')')).join('');
   const help=helpUsed(i,j,r);
-  const progress=help.length?'in Arbeit · mit '+help.join(', '):'in Arbeit';
+  const state=r.roundState==='skipped'?'übersprungen':hasWork(r)?'in Arbeit':'geöffnet';
+  const progress=help.length?state+' · mit '+help.join(', '):state;
   const draft=!r.done&&r.values.some(Boolean)?line('Eingetragen: '+r.values.map(v=>v.trim()||'–').join(' · ')):'';
   return '<tr><td>'+esc(t.title)+expression+reflections+'</td><td>'+esc(r.done?r.outcome:progress)+(r.first?line('Erster Versuch: '+r.first.join(' · ')):'')+probes+(r.final?line('Geprüfte Antwort: '+r.final.join(' · ')):'')+draft+'</td></tr>';
  }).join('');
- app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a></div><h1>Mein Lernzettel</h1><p>Deine Versuche, Rechenwege und Hilfen aus dieser Sitzung.</p>'+(body?'<table><thead><tr><th>Aufgabe</th><th>Ergebnis</th></tr></thead><tbody>'+body+'</tbody></table>':'<p>Dein Lernzettel füllt sich, sobald du Aufgaben bearbeitest.</p>')+'<div class="actions noprint"><button id="print">Drucken</button>'+(rows.length?'<button class="quiet" id="clear-work">Lernzettel löschen</button>':'')+'</div>';
+ app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a></div><h1>Mein Lernzettel</h1><p>Deine Versuche, Rechenwege und Hilfen aus dieser Sitzung.</p>'+roundSummary+(body?'<table><thead><tr><th>Aufgabe</th><th>Ergebnis</th></tr></thead><tbody>'+body+'</tbody></table>':'<p>Dein Lernzettel füllt sich, sobald du Aufgaben bearbeitest.</p>')+'<div class="actions noprint"><button id="print">Drucken</button>'+(rows.length?'<button class="quiet" id="clear-work">Lernzettel löschen</button>':'')+'</div>';
  if(rows.length)app.insertAdjacentHTML('beforeend','<p class="noprint">Teilt ihr das Gerät? Sichere deinen Lernzettel bei Bedarf und lösche ihn, bevor das nächste Kind beginnt.</p>');
  document.getElementById('print').onclick=()=>window.print();
  if(rows.length)document.getElementById('clear-work').onclick=clearWork;
