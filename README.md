@@ -1,8 +1,8 @@
-# Mathewerkstatt · Klasse 7
+# Prozentwerkstatt · Klasse 7
 
 **[Prozentwerkstatt öffnen](https://uwarring82.github.io/grade-7-maths-trainer/)** · [Gemischte Aufgaben für einen späteren Besuch](https://uwarring82.github.io/grade-7-maths-trainer/#wiedersehen)
 
-Der erste deutschsprachige Prototyp umfasst Prozent- und Zinsrechnung. Die Aufgaben sind neu verfasst. Die einzelne HTML-Datei lässt sich auch herunterladen und offline im Browser öffnen. [HTML-Datei](docs/index.html)
+Die acht Stationen enthalten 38 Aufgaben zur Prozent- und Zinsrechnung. Beim Wiedersehen folgen vier weitere Aufgaben mit neuen Situationen und Zahlen. Die Aufgaben sind neu verfasst. Die einzelne HTML-Datei lässt sich auch herunterladen und offline im Browser öffnen. [HTML-Datei](docs/index.html)
 
 | Station | Lernziele |
 | --- | --- |
@@ -15,7 +15,7 @@ Der erste deutschsprachige Prototyp umfasst Prozent- und Zinsrechnung. Die Aufga
 | Zinsen & Zeit | Kapital, Zinssatz, Jahreszinsen und Endkapital bestimmen, einfache Zinsen für Monate und Tage berechnen |
 | Gemischte Aufgaben | Bezüge in neuen Situationen selbst erkennen und proportionalen Umfang von quadratisch wachsender Fläche unterscheiden |
 
-Der Kurzcheck prüft Zahlen, Auswahl und Begründung gemeinsam. Der Lernzettel hält erste Versuche, Hilfen und eigene Erklärungen bis zum Neuladen fest und kann gedruckt werden. Die Anwendung hat keine Konten, externen Skripte oder Analysefunktionen. GitHub Pages protokolliert Besucher-IP-Adressen für Sicherheitszwecke. [GitHub-Dokumentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
+Der Kurzcheck prüft Zahlen, Auswahl und Begründung gemeinsam. Der Lernzettel hält erste Versuche, geprüfte Zwischenantworten, Hilfen und eigene Erklärungen bis zum Neuladen fest und kann gedruckt werden. Die Anwendung hat keine Konten, externen Skripte oder Analysefunktionen. GitHub Pages protokolliert Besucher-IP-Adressen für Sicherheitszwecke. [GitHub-Dokumentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 
 ## Review
 
