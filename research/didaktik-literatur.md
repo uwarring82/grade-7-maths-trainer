@@ -88,7 +88,7 @@ Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständi
 **Für die Werkstatt.**
 
 - Das freie Textfeld ist die am wenigsten gestützte Form. Besser sind Satzanfänge oder eine Auswahl von Begründungen, wie in Station 8, Aufgabe 3.
-- Nach Abgabe der ersten Antwort könnte eine Preisaufgabe fragen „Welche Größe entspricht hier 100 %?“ Zur Auswahl stehen „alter Preis“, „neuer Preis“ oder „Rabatt“. Für „Ich denke das, weil …“ bleibt Platz für eigene Worte. Der Lernzettel könnte die gewählte Bezugsgröße und die freie Begründung getrennt ausweisen. Die Auswahl lässt sich automatisch prüfen, die Begründung liest die beobachtende Person. Die Zahl der Pflichtstellen lässt sich aus diesen Studien nicht ableiten.
+- Bei einer Rückwärtsaufgabe wie dem reduzierten Rucksack könnte das Kind nach seiner ersten Preisangabe die Frage „Welche Größe entspricht hier 100 %?“ beantworten. Zur Auswahl stehen „alter Preis“, „neuer Preis“ oder „Rabatt“. Für „Ich denke das, weil …“ bleibt Platz für eigene Worte. Der Lernzettel könnte die gewählte Bezugsgröße und die freie Begründung getrennt ausweisen. Die Auswahl lässt sich automatisch prüfen, die Begründung liest die beobachtende Person. Die Zahl der Pflichtstellen lässt sich aus diesen Studien nicht ableiten.
 - Die Empfehlung „erklären, warum der verbreitete Fehler falsch ist" passt genau zu den Zwischenfragen bei „um" und „auf".
 
 ## 5. Erst probieren oder erst erklären?
@@ -102,7 +102,7 @@ Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständi
 
 **Für die Werkstatt.**
 
-- Bei den beiden Lampen sollte der Prototyp zuerst beide Endpreise erfassen und den Erstversuch festhalten. Vor der ersten Rückmeldung beantworten alle Kinder anschließend dieselbe Frage. „Wie viel Prozent des alten Preises zahlst du bei A, wie viel bei B?“ Anschließend können die Zwischenfragen an die ersten Preise anknüpfen. Die spätere Prozentangabe zeigt, wie das Kind den Preisanteil zu diesem Zeitpunkt deutet. Es kann den ursprünglichen Preisvergleich auch korrekt über den Rabatt in Euro gelöst haben.
+- Bei beiden Lampen entspricht der alte Preis 100 %. Die Wahl dieser Bezugsgröße zeigt daher noch nicht, wie das Kind „um“ und „auf“ deutet. Für den Pilot sollte der Prototyp zuerst die beiden Endpreise als Erstversuch festhalten. Vor der ersten Rückmeldung erhalten alle Kinder die Frage „Wie viel Prozent des alten Preises zahlst du bei A, wie viel bei B?“ Ändert ein Kind danach einen Preis, bleiben der Erstversuch und das überarbeitete Preispaar im Lernzettel sichtbar. Die Überarbeitung erhält den Vermerk „nach Prozentfrage geändert“. Eine spätere Korrektur mit zusätzlichem Hinweis erhält den eigenen Vermerk „nach Hinweis“. Die diagnostischen Zwischenfragen können weiterhin an die ersten Preise anknüpfen. Die spätere Prozentangabe zeigt, wie das Kind den Preisanteil zu diesem Zeitpunkt deutet. Es kann den ursprünglichen Preisvergleich auch korrekt über den Rabatt in Euro gelöst haben.
 - Für Verfahrensübungen (Zinsen für Tage, Winkel) spricht mehr für „erst erklären".
 - Für die Reihenfolge von Kurzerklärung und Aufgabentext in den Stationen 1 bis 7 gibt die Literatur keine eindeutige Antwort. Das ist eine gute Frage für die Erprobung: dieselbe Aufgabe einmal mit Erklärung davor, einmal danach.
 
@@ -129,12 +129,12 @@ Experimente zum Ausblenden zeigen, dass ein schrittweiser Übergang (vollständi
 - **Abrufen.** Eine Übersicht über 50 Experimente in Schulen und Hochschulen findet in 57 % der Fälle mittlere bis große Vorteile.
 - **Verteilen.** In der Studie von Barzagar Nazari & Ebersbach (*Applied Cognitive Psychology*) übten 118 Siebtklässler Wahrscheinlichkeitsrechnung und Baumdiagramme. Beide Gruppen bearbeiteten dieselben drei Übungssätze, entweder am selben Tag oder an drei aufeinanderfolgenden Tagen. Für die beiden Nachtests berichtet Tabelle 2 die Gruppenmittel. Abschnitt 3.2 beschreibt die bayesschen Regressionen, jeweils unter Berücksichtigung der Leistung im ersten Übungssatz.
 
-| Nachtest in Klasse 7 | Mittlere Testleistung, verteilt / geballt | Geschätzter Vorteil in Testpunkten, Mittelwert und 95-%-Glaubwürdigkeitsintervall | Evidenzverhältnis für einen positiven Effekt |
+| Nachtest in Klasse 7 | Mittlere Testleistung, verteilt / geballt | Geschätzter Vorteil auf der Skala von 0 bis 12 Punkten (Mittelwert und 95-%-Glaubwürdigkeitsintervall) | Evidenzverhältnis für einen positiven Effekt |
 | --- | --- | --- | --- |
 | Nach einer Woche | 51 % / 44 % | +0,93 [−0,18 bis +2,06] | 18 : 1 |
 | Nach sechs Wochen | 51 % / 45 % | +0,79 [−0,35 bis +1,94] | 10 : 1 |
 
-Die Autorinnen werten die Verhältnisse als deutliche Evidenz für einen Vorteil zu beiden Zeitpunkten. Ihr gerichteter Vergleich fragt, wie viel wahrscheinlicher ein positiver als ein null oder negativ ausfallender Effekt im Modell ist. Das zweiseitige Intervall beschreibt die Unsicherheit über die **Größe** des Vorteils. Bei beiden Nachtests umfasst es auch kleine negative Werte. Der direkte Gruppenvergleich nach sechs Wochen war eine Zusatzanalyse. Für ein langsameres Vergessen zwischen den Tests lieferte das Modell der Leistungsänderung keine Evidenz (Evidenzverhältnis 0,6). [Originalarbeit, Tabelle 2 und Abschnitt 3.2](https://onlinelibrary.wiley.com/doi/10.1002/acp.3485) · [Dieselben Ergebnisse in der Dissertation, Kapitel II, S. 42–44 (PDF ab Seite 46)](https://d-nb.info/1177741938/34#page=46)
+Auf der 12-Punkte-Skala entsprechen die geschätzten Vorteile rund 7,8 bzw. 6,6 Prozentpunkten der erreichbaren Punktzahl. Die Evidenzverhältnisse vergleichen innerhalb des Modells die Wahrscheinlichkeiten für einen positiven Effekt und für einen Effekt von null oder darunter. Für einen positiven Effekt ergeben sich so nach einer Woche 18/19 (rund 95 %) und nach sechs Wochen 10/11 (rund 91 %). Ein Bayes-Faktor gegen eine punktförmige Nullhypothese würde einen anderen Vergleich erfordern. Das zweiseitige Intervall beschreibt die Unsicherheit über die **Größe** des Vorteils. Bei beiden Nachtests umfasst es auch kleine negative Werte. Der direkte Gruppenvergleich nach sechs Wochen war eine Zusatzanalyse. Für ein langsameres Vergessen zwischen den Tests lieferte das Modell der Leistungsänderung keine Evidenz (Evidenzverhältnis 0,6). [Originalarbeit, Tabelle 2 und Abschnitt 3.2](https://onlinelibrary.wiley.com/doi/10.1002/acp.3485) · [Dieselben Ergebnisse in der Dissertation, Kapitel II, S. 42–44 (PDF ab Seite 46)](https://d-nb.info/1177741938/34#page=46)
 
 Eine weitere Studie derselben Autorinnen (*Trends in Neuroscience and Education*) untersuchte 81 Siebtklässler. Nach zwei Wochen fanden sie keine Evidenz für einen Gruppenunterschied, nach sechs Wochen deutliche Evidenz für einen Vorteil des verteilten Übens. Dass besonders Lernende im mittleren Leistungsbereich profitierten, stammt aus einer explorativen Analyse. Für andere mathematische Verfahren fanden Ebersbach & Barzagar Nazari (2020) keinen robusten Vorteil. [Studie mit 81 Lernenden](https://doi.org/10.1016/j.tine.2019.100122) · [Vergleichsstudie zu mathematischen Verfahren](https://doi.org/10.3389/fpsyg.2020.00811)
 
@@ -186,7 +186,7 @@ Unverändert bleibt die Empfehlung, Erklärungen in den Stationen auszublenden (
 
 1. Lesen die Kinder die Kurzerklärung, bevor sie rechnen, oder überspringen sie sie?
 2. Erkennen Kinder in einer vermischten Aufgabe, welche Größe gesucht ist, wenn kein Stationstitel hilft?
-3. Welche Bezugsgröße wählt das Kind nach Abgabe des Preises, und wie begründet es die Auswahl in eigenen Worten?
+3. Welche Bezugsgröße wählt das Kind bei einer Rückwärtsaufgabe nach Abgabe des Preises, und wie begründet es die Auswahl in eigenen Worten?
 4. Korrigieren Kinder nach „Prüfe das Feld …" sinnvoll, oder raten sie?
 5. Wählt das Kind bei zwei einzeln gestellten „um“- und „auf“-Aufgaben jeweils den passenden Ansatz? Stimmen auch die Endpreise? Dieselben Beobachtungen beim Wiedersehen mit neuen Zahlen festhalten.
 
