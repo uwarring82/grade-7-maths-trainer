@@ -37,6 +37,8 @@ The distinction between **representation** and **exercise** matters for authors.
 
 EEF recommendations 1–3 support checking prior knowledge, connecting representations to the mathematics, and using worked examples to compare strategies. NCETM describes varying selected features while holding others constant. Changing one feature in the strip exercise is our application of that principle. Neither source evaluates this trainer.
 
+**Prototype coverage.** The German percentage pilot checks numeric entries and selected reasons, and offers separate follow-up questions for selected errors involving reference quantities and discounts. Other wrong answers first identify a field for an unaided retry. Written and self-reported oral explanations use comparison statements. A teacher still needs to judge the explanations and whether a follow-up distinguishes the proposed causes in practice. The entry check samples comparison of percentages. Completion of that check alone gives no evidence about solving for the part or the whole. The four revisit tasks have their own link for an adult to issue later.
+
 ## 3. Two examples for testing the framework
 
 ### Example A · When does doubling the length double the price?
