@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 URL = (Path(__file__).resolve().parents[1] / "docs" / "index.html").as_uri()
 # One row per task, one entry per visible answer field, in display order.
@@ -227,6 +227,28 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
     reset()
     page.reload()
     assert not page.locator("tbody tr").count()
+
+    # Start with a concrete estimate, then keep the route across reloads.
+    visit("")
+    page.set_viewport_size({"width": 320, "height": 720})
+    page.get_by_role("link", name="Startrunde beginnen").tap()
+    expect(page.locator(".kicker")).to_contain_text("1 von 9")
+    answers(65)
+    submit()
+    page.locator("#next a").tap()
+    page.reload()
+    expect(page.locator(".kicker")).to_contain_text("2 von 9")
+    visit("")
+    page.get_by_role("link", name="Startrunde fortsetzen").tap()
+    for step in range(2, 10):
+        expect(page.locator(".kicker")).to_contain_text(f"{step} von 9")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        if step == 8:
+            page.locator("#hint").tap()
+            scale = page.locator(".ruler")
+            assert "? %" in scale.inner_text() and "88 %" not in scale.get_attribute("aria-label")
+        page.locator("aside .actions a").tap()
+    expect(page.locator("h1")).to_have_text("Mein Lernzettel")
 
     blocked = browser.new_context()
     blocked.add_init_script("Object.defineProperty(window, 'sessionStorage', {get() {throw new Error('blocked')}})")
