@@ -17,6 +17,10 @@ Die acht Stationen enthalten 38 Aufgaben zur Prozent- und Zinsrechnung. Beim Wie
 
 Der Kurzcheck prüft Zahlen, Auswahl und Begründung gemeinsam. Der Lernzettel hält erste Versuche, geprüfte Zwischenantworten, Hilfen und eigene Erklärungen bis zum Neuladen fest und kann gedruckt werden. Die Anwendung hat keine Konten, externen Skripte oder Analysefunktionen. GitHub Pages protokolliert Besucher-IP-Adressen für Sicherheitszwecke. [GitHub-Dokumentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 
+## Veröffentlichung
+
+Direkt vor einem Release `python3 tools/stamp_release.py` ausführen. Das Skript trägt den aktuellen Berliner Zeitstempel mit MEZ oder MESZ in `docs/index.html` ein. Diese Datei einchecken und identisch als `index.html` auf `gh-pages` veröffentlichen. Die Offline-Kopie trägt dieselbe Version.
+
 ## Review
 
 [White paper · Draft 0.3](WHITE-PAPER.md) · [Fachliche und didaktische Begutachtung](https://github.com/uwarring82/grade-7-maths-trainer/pull/2)
