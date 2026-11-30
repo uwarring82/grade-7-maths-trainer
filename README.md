@@ -2,6 +2,8 @@
 
 **[Prozentwerkstatt öffnen](https://uwarring82.github.io/grade-7-maths-trainer/)** · [Gemischte Aufgaben für einen späteren Besuch](https://uwarring82.github.io/grade-7-maths-trainer/#wiedersehen)
 
+Die [Startrunde](https://uwarring82.github.io/grade-7-maths-trainer/#startrunde/1) beginnt mit einer Schätzung am Balken. Es folgen der Kurzcheck, die fünf Preisaufgaben aus Station 5, der Tank und der Museumsbesuch. Für die erste begleitete Sitzung sind rund 30–40 Minuten vorgesehen. Kinder können Aufgaben überspringen und den Lernzettel jederzeit öffnen. Bei geteilten Geräten den Lernzettel bei Bedarf sichern und vor dem Wechsel zum nächsten Kind löschen.
+
 Die acht Stationen enthalten 38 Aufgaben zur Prozent- und Zinsrechnung. Beim Wiedersehen folgen vier weitere Aufgaben mit neuen Situationen und Zahlen. Die Aufgaben sind neu verfasst. Die einzelne HTML-Datei lässt sich auch herunterladen und offline im Browser öffnen. [HTML-Datei](docs/index.html)
 
 | Station | Lernziele |
