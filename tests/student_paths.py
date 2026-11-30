@@ -61,10 +61,23 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
         page.once("dialog", lambda dialog: dialog.accept())
         page.reload()
 
+    examples = set()
     for i, tasks in enumerate(CASES, 1):
         for j, values in enumerate(tasks, 1):
             visit(f"station/{i}/{j}" if i <= 8 else f"wiedersehen/{j}")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            lesson = page.locator(".mini-lesson")
+            example = page.locator("#task-example")
+            assert lesson.is_visible()
+            independent = i >= 8 or (i, j) == (5, 1)
+            assert lesson.evaluate("el => el.tagName") == ("DETAILS" if independent else "SECTION")
+            assert not example.locator("p").first.is_visible()
+            example.locator("summary").tap()
+            text = example.locator("p").last.inner_text()
+            assert text.strip() and text not in examples
+            examples.add(text)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            example.locator("summary").tap()
             answers(*values)
             if page.locator("#oral").count():
                 page.locator("#oral").check()
@@ -125,6 +138,7 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
     assert "nach Korrektur" in page.locator("tbody").inner_text()
 
     visit("kurzcheck")
+    assert not page.locator("#task-example p").first.is_visible()
     answers(18/30*100, 24/40*100, "beide","Beide Brüche lassen sich auf 3/5 kürzen.")
     page.locator("#reason").fill("Beide Brüche ergeben drei Fünftel.")
     submit()
@@ -134,6 +148,15 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
     text = page.locator("tbody").inner_text()
     assert "undefined" not in text and "Ich habe beide Anteile bestimmt. ja" in text
     page.pdf(path=str(Path(tmp) / "lernzettel.pdf"))
+
+    reset()
+    visit("kurzcheck")
+    page.locator("#task-example summary").tap()
+    answers(60, 60, "beide", "Beide Brüche lassen sich auf 3/5 kürzen.")
+    submit()
+    assert page.locator("#next a").first.get_attribute("href") == "#station/1/1"
+    visit("bilanz")
+    assert "mit Aufgabenbeispiel" in page.locator("tbody").inner_text()
 
     visit("station/1/2")
     page.locator("#percentNumber").fill("60")
