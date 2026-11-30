@@ -2,9 +2,9 @@
 :root{--ink:#49223c;--muted:#694956;--paper:#fff7fa;--line:#e0bdcd;--sea:#922054;--light:#f4e5f6;--yellow:#fbd1db;--accent:#76395f}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.52 "Atkinson Hyperlegible Next",system-ui,sans-serif}header,footer,.wrap{max-width:1100px;margin:auto}header{padding:20px 28px;display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--line)}.brand{font:700 19px Georgia,serif;letter-spacing:.01em;color:var(--ink);text-decoration:none}.brand b{display:inline-grid;place-items:center;background:var(--sea);color:white;border-radius:9px;width:36px;height:36px;margin-right:9px;font:700 21px Georgia}.right{margin-left:auto}.wrap{padding:34px 28px 45px}h1,h2,h3{font-family:Georgia,serif;line-height:1.12;letter-spacing:-.035em;margin:0 0 .4em}h1{font-size:clamp(36px,5.5vw,70px)}h2{font-size:clamp(25px,3.3vw,37px)}h3{font-size:23px}p{margin:6px 0 15px}.kicker,small{font-size:13px;font-weight:650;color:var(--muted)}.kicker{margin-bottom:10px}.hero,.work{display:grid;grid-template-columns:1.12fr 1fr;gap:34px;align-items:center}.hero{padding:21px 0 32px}.hero p{max-width:44ch}.lab,.card,.panel{background:#fffbfd;border:1px solid var(--line);border-radius:16px;padding:22px}.lab{background:#f6d7e4}.lab .big{font:700 37px/1.1 Georgia;margin:10px 0}.controls,.actions,.crumbs,.chips{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.actions{margin-top:14px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.tile{display:block;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-top:4px solid var(--sea);border-radius:10px;padding:16px;background:#fffbfe}.tile:nth-child(3n+2){border-top-color:#c16b89}.tile:nth-child(3n){border-top-color:#9562a2}.tile:hover,.tile:focus-visible{background:#fae6ef}.tile h3{font-size:21px;margin-top:12px}.tile small{font-weight:500}.button,button{background:var(--sea);color:#fff;cursor:pointer;border:1px solid var(--sea);border-radius:8px;padding:10px 15px;font:650 15px/1.35 inherit;font-family:inherit;font-size:15px;text-decoration:none;display:inline-block}.quiet,header a.right{color:var(--ink);background:transparent;border-color:var(--line)}a{color:var(--sea)}button:hover,.button:hover{filter:brightness(.93)}:focus-visible{outline:3px solid #742c74;outline-offset:3px}footer{border-top:1px solid var(--line);padding:16px 28px;font-size:13px;color:var(--muted)}.crumbs{margin-bottom:20px;font-size:14px}.work{grid-template-columns:minmax(0,2.1fr) minmax(200px,.9fr);align-items:start}.panel{background:#f3e6f3}.panel p{font-size:15px}.taskhead{padding:7px 0 13px}.card>p{font-size:18px}.fields{display:grid;gap:12px;margin:16px 0}label{display:block;font-weight:600;font-size:15px}.field{display:flex;align-items:center;gap:9px;margin-top:4px}.unit{font-weight:500}input,select,textarea{font:inherit;color:var(--ink);border:1px solid #a47b90;border-radius:7px;background:#fff;padding:8px;max-width:100%}input[type=text]{width:140px}input[type=range]{accent-color:var(--sea);width:100%;padding:0;min-height:28px}select{min-width:5em}textarea{width:100%}.bar{height:34px;border:1px solid var(--ink);position:relative;overflow:hidden;background:#fff4f9;border-radius:4px;margin-top:10px}.bar>i{display:block;height:100%;background:var(--sea)}.bar>em{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(var(--step) - 1px),#c68ba8 calc(var(--step) - 1px) var(--step))}.scale{display:flex;justify-content:space-between;font-size:12px}.pie{width:110px;height:110px;border:1px solid var(--ink);border-radius:50%;background:conic-gradient(var(--sea) 0 var(--sweep),#f2cfdf var(--sweep) 100%)}.note,.feed{border-left:4px solid #aa5478;background:#fce4eb;padding:12px;margin:14px 0}.feed.ok{background:var(--light);border-color:var(--sea)}.navtask{display:flex;flex-wrap:wrap;gap:6px}.navtask a{font-size:14px;border:1px solid var(--line);border-radius:6px;padding:5px 9px;text-decoration:none}.navtask a[aria-current]{background:var(--ink);color:white}.mt{margin-top:26px}.progress{font-size:13px;color:var(--muted)}details>summary{cursor:pointer}fieldset{border:0;padding:0;margin:0}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:7px;border-bottom:1px solid var(--line)}.lab input{margin:6px 0}.lab select{padding:3px 7px}button:disabled{opacity:.6;cursor:default}
 @media(max-width:760px){.hero,.work{grid-template-columns:1fr;gap:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:20px 16px 32px}header,footer{padding:14px 16px}.hero{padding:8px 0 24px}.lab,.card,.panel{padding:16px}.tile{padding:12px}.tile h3{font-size:18px}.right{font-size:13px}}@page{margin:14mm}@media print{header,footer,.noprint,.crumbs{display:none}.wrap{padding:0}.card{border:0}}
  .card,.panel,.fields,.fields>div,.field{min-width:0}.field select{min-width:0;width:100%}.card table{font-size:14px}.card td,.card th{padding:4px}.pie{margin:12px 0}.fields select{width:min(100%,34em)}
- .ruler{margin:18px 10px 22px}.marks{position:relative;height:28px}.marks span{position:absolute;transform:translateX(-50%);font-size:12px;white-space:nowrap}.marks span:first-child{transform:none}.marks span:last-child{transform:translateX(-100%)}.rail{height:16px;background:repeating-linear-gradient(90deg,var(--sea) 0 2px,transparent 2px var(--step)),linear-gradient(90deg,#e6a7c4 var(--filled),#fff4f9 var(--filled));border:1px solid var(--ink);margin-bottom:5px}.angle-tools{display:flex;align-items:center;gap:8px;margin:8px 0}.angle-tools button{min-width:46px;min-height:44px}.angle-tools input{width:74px}.reason-box{margin:18px 0}.reason-box textarea{margin-top:6px}.feed fieldset{margin-top:10px}.feed select{display:block;width:100%}.field-error{outline:2px solid var(--sea)}@media print{tr{break-inside:avoid}body{background:white}td{vertical-align:top;overflow-wrap:anywhere}small{color:#392532}}
+ .ruler{margin:18px 10px 22px}.marks{position:relative;height:28px}.marks span{position:absolute;transform:translateX(-50%);font-size:12px;white-space:nowrap}.marks span:first-child{transform:none}.marks span:last-child{transform:translateX(-100%)}.rail{height:16px;background:repeating-linear-gradient(90deg,var(--sea) 0 2px,transparent 2px var(--step)),linear-gradient(90deg,#a94475 var(--filled),#fff4f9 var(--filled));border:1px solid var(--ink);margin-bottom:5px}.angle-tools{display:flex;align-items:center;gap:8px;margin:8px 0}.angle-tools button{min-width:46px;min-height:44px}.angle-tools input{width:74px}.reason-box{margin:18px 0}.reason-box textarea{margin-top:6px}.feed fieldset{margin-top:10px}.feed select{display:block;width:100%}.field-error{outline:2px solid var(--sea)}@media print{tr{break-inside:avoid}body{background:white}td{vertical-align:top;overflow-wrap:anywhere}small{color:#392532}}
 .identity{min-width:0}.release{display:block;font-size:12px;font-weight:500;line-height:1.4;font-variant-numeric:tabular-nums;margin-top:3px}.release time{white-space:nowrap}@media(max-width:400px){header{gap:8px}.release{font-size:11px}}
-</style></head><body><header><div class="identity"><a class="brand" href="#"><b>%</b> Prozentwerkstatt</a><small class="release">Version <time id="release-version" datetime="2026-11-30T13:14:45Z">2026.11.30-141445 MEZ</time></small></div><a class="button right quiet" href="#bilanz">Mein Lernzettel</a></header><main id="app" class="wrap"></main><footer>Mathematik · Klasse 7 · Diese Sitzung läuft auf deinem Gerät. Beim Neuladen beginnt ein neuer Lernzettel.</footer><script>
+</style></head><body><header><div class="identity"><a class="brand" href="#"><b>%</b> Prozentwerkstatt</a><small class="release">Version <time id="release-version" datetime="2026-11-30T13:22:56Z">2026.11.30-142256 MEZ</time></small></div><a class="button right quiet" href="#bilanz">Mein Lernzettel</a></header><main id="app" class="wrap"></main><footer>Mathematik · Klasse 7 · Diese Sitzung läuft auf deinem Gerät. Beim Neuladen beginnt ein neuer Lernzettel.</footer><script>
 // Numeric fields accept German decimals and fractions. Choices use the same options for every learner.
 const num=(label,value,unit='',tolerance=0)=>({label,value,unit,tolerance});
 const choose=(label,options,value)=>({label,options,value});
@@ -15,31 +15,31 @@ const draw=(label,value)=>({...num(label,value,'%'),draw:true});
 const roles=['Grundwert','Prozentwert','Prozentsatz'];
 const stations=[
 {title:'Brüche & Prozente',short:'Anteile',intro:'Ein ganzer Streifen steht für 100 %. Teile ihn in gleich große Stücke. Drei von vier Stücken entsprechen 75 von 100.',example:'3/4 = 75/100 = 0,75 = 75 %', tasks:[
-q('Einen Anteil schätzen','Der dunkle Teil zeigt den Fortschritt beim Laden. Schätze auf etwa fünf Prozentpunkte genau.',[num('Meine Schätzung',65,'%',5)],'Suche erst die Hälfte und dann drei Viertel.','Die Marke liegt bei 65 %. Schätzungen von 60 bis 70 % passen.',strip(65,1,'Ein Ladebalken, etwas weiter als zur Hälfte und weniger als drei Viertel gefüllt.')),
-q('Einen Streifen einstellen','Stelle am Streifen drei Fünftel ein. Du kannst den Regler mit den Pfeiltasten bewegen.',[draw('Gefüllter Anteil',60)],'Ein Fünftel entspricht 20 %.','3 × 20 % = 60 %.'),
+q('Einen Anteil schätzen','Der dunkle Teil zeigt den Fortschritt beim Laden. Schätze den Anteil in Prozent. Deine Schätzung darf um bis zu fünf Prozentpunkte abweichen.',[num('Meine Schätzung',65,'%',5)],'Suche erst die Hälfte und dann drei Viertel.','Die Marke liegt bei 65 %. Schätzungen von 60 bis 70 % passen.',strip(65,1,'Ein Ladebalken, etwas weiter als zur Hälfte und weniger als drei Viertel gefüllt.')),
+q('Einen Streifen einstellen','Stelle am Streifen drei Fünftel ein. Nutze den Regler oder gib eine Prozentzahl ein.',[draw('Gefüllter Anteil',60)],'Ein Fünftel entspricht 20 %.','3 × 20 % = 60 %.'),
 q('Drei Schreibweisen','Sieben von zwanzig Feldern sind markiert. Gib den Anteil als Bruch, Dezimalzahl und Prozentzahl an.',[{...num('Bruch',0.35),fraction:true},{...num('Dezimalzahl',0.35),decimal:true},num('Prozentzahl',35,'%')],'Erweitere den Bruch auf Hundertstel.','7/20 = 35/100 = 0,35 = 35 %.',strip(35,20,'7 von 20 gleich großen Feldern sind markiert.')),
-q('Den passenden Bruch finden','Welche Brüche bezeichnen 12,5 %? Gib einen passenden Bruch an.',[{...num('Ein gleichwertiger Bruch',0.125),fraction:true}],'12,5 % sind die Hälfte von 25 %.','Zum Beispiel 1/8 oder 2/16.'),
+q('Den passenden Bruch finden','Gib einen Bruch an, der 12,5 % entspricht.',[{...num('Ein gleichwertiger Bruch',0.125),fraction:true}],'12,5 % sind die Hälfte von 25 %.','Zum Beispiel 1/8 oder 2/16.'),
 q('Promille lesen','Von 2 000 Perlen sind 6 golden. Wie groß ist der Anteil in Promille und in Prozent?',[num('Pro tausend',3,'‰'),num('Pro hundert',0.3,'%')],'Halbiere 6 von 2 000 für den Anteil an 1 000.','6/2 000 = 3/1 000 = 3 ‰ = 0,3 %.')]},
 {title:'Am Doppelstreifen',short:'Streifen',intro:'Am Doppelstreifen stehen oben Prozente und unten Mengen. Gehst du auf einer Skala doppelt so weit, verdoppelt sich auch der Wert auf der anderen.',example:'100 % ↔ 48 MB · 25 % ↔ 12 MB',tasks:[
 q('In gleichen Schritten zählen','Ein Paket hat 72 MB. Trage die geladenen Mengen für drei Marken ein.',[num('Bei 10 %',7.2,'MB'),num('Bei 30 %',21.6,'MB'),num('Bei 100 %',72,'MB')],'Teile die Gesamtmenge zuerst durch zehn.','Ein Zehntel sind 7,2 MB. Drei solche Schritte ergeben 21,6 MB.'),
 q('Vom Bild zur Datenmenge','Das ganze Paket umfasst 56 GB. Lies den markierten Anteil ab und bestimme die geladene Menge.',[num('Anteil',75,'%'),num('Geladen',42,'GB')],'Wie viele der vier gleichen Abschnitte sind gefüllt?','3/4 von 56 GB sind 42 GB.',strip(75,4,'Drei von vier Abschnitten sind gefüllt.')),
 q('Gleicher Anteil, andere Menge','Zwei Dateien sind zu 40 % geladen. Datei A umfasst 35 MB, Datei B 90 MB. Wie viele MB sind jeweils geladen?',[num('Datei A',14,'MB'),num('Datei B',36,'MB')],'10 % ist jeweils ein Zehntel der ganzen Datei.','4 × 3,5 MB = 14 MB. Bei B sind es 4 × 9 MB = 36 MB.'),
-q('Eine Schrittweite wählen','Ein Paket umfasst 45 MB. Mit welcher Schrittweite erreichst du genau 100 %, wenn jeder Schritt 9 MB lädt? Wie viele Schritte brauchst du?',[num('Anteil je Schritt',20,'%'),num('Anzahl Schritte',5)],'Wie oft passt 9 in 45?','5 gleiche Schritte ergeben das Ganze. Jeder Schritt entspricht 20 %.')]},
+q('Eine Schrittweite wählen','Ein Paket umfasst 45 MB. Jeder Schritt lädt 9 MB. Wie viel Prozent des Pakets sind das? Nach wie vielen Schritten ist es vollständig geladen?',[num('Anteil je Schritt',20,'%'),num('Anzahl Schritte',5)],'Wie oft passt 9 in 45?','5 gleiche Schritte ergeben das Ganze. Jeder Schritt entspricht 20 %.')]},
 {title:'Die drei Grundaufgaben',short:'Grundaufgaben',intro:'Der Grundwert G ist das Ganze. Der Prozentwert W ist der Teil in derselben Einheit. Der Prozentsatz p % beschreibt das Verhältnis zwischen beiden.',example:'G = 80 Plätze · W = 20 Plätze · p = 25',tasks:[
-q('Was ist gesucht?','Von 180 Plätzen sind 45 belegt. Gesucht ist der Anteil in Prozent. Ordne die drei Rollen zu.',[choose('180 Plätze',roles,'Grundwert'),choose('45 Plätze',roles,'Prozentwert'),choose('Gesucht',roles,'Prozentsatz')],'Welche Zahl entspricht hier 100 %?','180 ist das Ganze, 45 der Teil. Der gesuchte Prozentsatz ist 25 %.'),
-q('Zwei Rechenwege','Ein Beet misst 140 m². Kräuter bedecken 35 % der Beetfläche. Ergänze zuerst die Tabelle und rechne dann mit dem Faktor.',[num('10 % von 140',14,'m²'),num('5 % von 140',7,'m²'),num('Faktor für 35 %',0.35),num('Kräuterfläche',49,'m²')],'35 % = 3 × 10 % + 5 %.','3 × 14 + 7 = 49. Mit dem Faktor erhältst du 0,35 × 140 = 49.'),
+q('Was ist gesucht?','Von 180 Plätzen sind 45 belegt. Gesucht ist der Anteil in Prozent. Ordne die Fachbegriffe zu.',[choose('180 Plätze',roles,'Grundwert'),choose('45 Plätze',roles,'Prozentwert'),choose('Gesucht',roles,'Prozentsatz')],'Welche Zahl entspricht hier 100 %?','180 ist das Ganze, 45 der Teil. Der gesuchte Prozentsatz ist 25 %.'),
+q('Zwei Rechenwege','Ein Beet misst 140 m². Kräuter bedecken 35 % der Beetfläche. Bestimme zuerst 10 % und 5 %. Berechne dann die Kräuterfläche mit dem Dezimalfaktor.',[num('10 % von 140',14,'m²'),num('5 % von 140',7,'m²'),{...num('Dezimalfaktor für 35 %',0.35),decimal:true},num('Kräuterfläche',49,'m²')],'35 % = 3 × 10 % + 5 %.','3 × 14 + 7 = 49. Mit dem Faktor erhältst du 0,35 × 140 = 49.'),
 q('Prozentsatz bestimmen','Eine Strecke ist 32 km lang. Du bist 12 km gefahren. Wie viel Prozent hast du geschafft?',[num('Geschaffter Anteil',37.5,'%')],'Berechne Teil geteilt durch Ganzes.','12/32 × 100 = 37,5 %.'),
 q('Den Grundwert rekonstruieren','Ein Download zeigt 27 MB bei 45 %. Wie groß ist die Datei und wie viel fehlt?',[num('Ganze Datei',60,'MB'),num('Noch zu laden',33,'MB')],'9 MB entsprechen 15 %. Wie viel ist dann 100 %?','27 : 0,45 = 60 MB. Es fehlen 60 − 27 = 33 MB.'),
 q('Eine eigene Aufgabe','Erfinde eine Aufgabe, deren Lösung „30 %“ ist. Trage dein Ganzes und deinen Teil ein.',[{...num('Mein Grundwert',0),positive:true},{...num('Mein Prozentwert',0),positive:true}],'Wähle zuerst ein Ganzes, etwa ein Vielfaches von zehn.','Ein mögliches Paar ist 50 und 15. Entscheidend ist Teil : Ganzes = 0,3.')]},
 {title:'Kreis & Verteilung',short:'Diagramme',intro:'Ein ganzer Kreis hat 360°. Ein Prozent entspricht 3,6°. Streifen und Kreis können dieselbe Verteilung zeigen.',example:'25 % von 360° = 90°',tasks:[
 q('Einen Sektor lesen','Die dunkle Fläche ist ein Viertel des Kreises. Wie groß sind Anteil und Mittelpunktswinkel?',[num('Anteil',25,'%'),num('Winkel',90,'°')],'Teile 100 und 360 jeweils durch vier.','Ein Viertel entspricht 25 % und 90°.',pie(25,'Ein Viertelkreis ist farbig markiert.')),
 q('Ein Kreisdiagramm planen','In einer AG wählen 40 % Musik, 35 % Theater und der Rest Tanz. Berechne die drei Winkel.',[num('Musik',144,'°'),num('Theater',126,'°'),num('Tanz',90,'°')],'Die drei Winkel müssen zusammen 360° ergeben.','40 × 3,6° = 144°, 35 × 3,6° = 126°. Für Tanz bleiben 90°.'),
-q('Vom Winkel zur Gruppe','Von 150 Jugendlichen sind 108° im Kreisdiagramm der Fahrradgruppe zugeordnet. Wie viele Jugendliche sind das?',[num('Anteil',30,'%'),num('Jugendliche',45)],'Welcher Bruch des Vollkreises ist 108/360?','108/360 = 0,30. Also gehören 45 Jugendliche zur Gruppe.')]},
+q('Vom Winkel zur Gruppe','Ein Kreisdiagramm zeigt 150 Jugendliche. Der Sektor der Fahrradgruppe hat 108°. Wie viele Jugendliche sind das?',[num('Anteil',30,'%'),num('Jugendliche',45)],'Welcher Bruch des Vollkreises ist 108/360?','108/360 = 0,30. Also gehören 45 Jugendliche zur Gruppe.')]},
 {title:'Angebote entschlüsseln',short:'Rabatte',intro:'„Um 20 % billiger“ lässt 80 % des alten Preises übrig. „Auf 20 % reduziert“ lässt 20 % übrig. Markiere zuerst, welche Größe 100 % ist.',example:'Alter Preis 60 € · Rabatt 12 € · neuer Preis 48 €',tasks:[
-q('Zwei Angebote','Zwei Lampen kosten ursprünglich jeweils 80 €. Der Laden senkt den Preis von Lampe A um 30 %. Der Laden senkt den Preis von Lampe B auf 30 % des ursprünglichen Preises. Was kosten sie jetzt?',[num('Lampe A',56,'€'),num('Lampe B',24,'€')],'Schreibe zu jedem Angebot den Anteil, der zu bezahlen ist.','A: 70 % von 80 € = 56 €. B: 30 % von 80 € = 24 €.'),
+q('Zwei Angebote','Zwei Lampen kosten ursprünglich jeweils 80 €. Lampe A wird um 30 % reduziert. Lampe B wird auf 30 % reduziert. Was kosten sie jetzt?',[num('Lampe A',56,'€'),num('Lampe B',24,'€')],'Schreibe zu jedem Angebot den Anteil, der zu bezahlen ist.','A: 70 % von 80 € = 56 €. B: 30 % von 80 € = 24 €.'),
 q('Den alten Preis finden','Ein Rucksack kostet nach 15 % Rabatt noch 68 €. Wie hoch waren der alte Preis und die Ersparnis?',[num('Alter Preis',80,'€'),num('Ersparnis',12,'€')],'68 € entsprechen 85 % des alten Preises.','68 : 0,85 = 80 €. Gespart wurden 12 €.'),
-q('Vom Schild zum Prozentsatz','Ein Spiel kostet jetzt 39 €. Auf dem Schild steht „13 € gespart“. Bestimme den alten Preis, den Rabatt in Prozent und den verbleibenden Preisanteil.',[num('Früher',52,'€'),num('Rabatt',25,'%'),num('Preisanteil',75,'%')],'Zu welcher Summe gehören die 13 € als Anteil?','39 + 13 = 52 €. 13/52 = 25 %. Zu zahlen sind 75 %.'),
-q('Angebote vergleichen','Ein Helm kostet ursprünglich 96 €. Laden A gibt 25 % Rabatt, B zieht 22 € ab. Welcher Laden ist günstiger und um wie viel?',[choose('Günstiger',['A','B','gleich teuer'],'A'),num('Preisunterschied',2,'€')],'Berechne beide Endpreise.','A verlangt 72 €, B verlangt 74 €. Bei A sparst du weitere 2 €.')]},
+q('Vom Schild zum Prozentsatz','Ein Spiel kostet jetzt 39 €. Auf dem Schild steht „13 € gespart“. Bestimme den alten Preis und den Rabatt in Prozent. Wie viel Prozent des alten Preises zahlst du noch?',[num('Früher',52,'€'),num('Rabatt',25,'%'),num('Preisanteil',75,'%')],'Zu welcher Summe gehören die 13 € als Anteil?','39 + 13 = 52 €. 13/52 = 25 %. Zu zahlen sind 75 %.'),
+q('Angebote vergleichen','Ein Helm kostet ursprünglich 96 €. Laden A gibt 25 % Rabatt. Bei B steht: „Von 96 € auf 74 € herabgesetzt.“ Welcher Laden ist günstiger und um wie viel?',[choose('Günstiger',['A','B','gleich teuer'],'A'),num('Preisunterschied',2,'€')],'Berechne beide Endpreise.','A verlangt 72 €, B verlangt 74 €. Bei A sparst du weitere 2 €.')]},
 {title:'Wachstum & Rückweg',short:'Veränderung',intro:'Veränderungen beziehen sich auf den jeweiligen Ausgangswert. Der Faktor für eine Zunahme um p % ist 1 + p/100, für eine Abnahme 1 − p/100.',example:'Um 8 % größer → Faktor 1,08',tasks:[
 q('Eine Zunahme berechnen','Eine Sammlung mit 240 Karten wächst um 15 %. Wie viele Karten kommen dazu und wie groß ist die Sammlung danach?',[num('Zuwachs',36,'Karten'),num('Neuer Bestand',276,'Karten')],'Finde erst 10 % und dann 5 %.','36 Karten kommen dazu. 240 × 1,15 = 276.'),
 q('Auf mehr als hundert Prozent','Ein Modell wird auf 125 % seiner Länge von 48 cm vergrößert. Wie groß sind Zunahme in Prozent und neue Länge?',[num('Zunahme',25,'%'),num('Länge',60,'cm')],'125 % bestehen aus 100 % und weiteren 25 %.','Der Faktor 1,25 ergibt 60 cm.'),
@@ -49,12 +49,12 @@ q('Zwei Änderungen kombinieren','Ein Gerät kostet 150 €. Der Preis steigt um
 q('Jahreszinsen','600 € liegen ein Jahr zu 2,5 % auf einem Konto. Wie groß sind Zinsen und neues Kapital?',[num('Zinsen',15,'€'),num('Neues Kapital',615,'€')],'Zinsen sind ein Prozentwert des Anfangskapitals.','600 × 0,025 = 15 €. Das neue Kapital ist 615 €.'),
 q('Kapital bestimmen','Nach einem Jahr erhältst du 18 € Zinsen bei 4 %. Welches Kapital war angelegt?',[num('Kapital',450,'€')],'18 € entsprechen 4 % des Kapitals.','18 : 0,04 = 450 €.'),
 q('Zinssatz bestimmen','Auf 800 € gibt es in einem Jahr 28 € Zinsen. Wie hoch ist der Jahreszinssatz?',[num('Zinssatz',3.5,'%')],'Teile die Jahreszinsen durch das Kapital.','28/800 × 100 = 3,5 %.'),
-q('Monate und Tage','900 € sind zu 4 % pro Jahr angelegt. Berechne die Zinsen für zwei getrennte Laufzeiten im 30/360-Modell.',[num('Für fünf Monate',15,'€'),num('Für 75 Tage',7.5,'€')],'Die Jahreszinsen sind 36 €. Nutze 5/12 bzw. 75/360.','36 × 5/12 = 15 €. 36 × 75/360 = 7,50 €.')]},
+q('Monate und Tage','900 € sind zu 4 % pro Jahr angelegt. Berechne die Zinsen für zwei getrennte Laufzeiten. Jeder Monat zählt 30 Tage, das Jahr 360 Tage.',[num('Für fünf Monate',15,'€'),num('Für 75 Tage',7.5,'€')],'Die Jahreszinsen sind 36 €. Nutze 5/12 bzw. 75/360.','36 × 5/12 = 15 €. 36 × 75/360 = 7,50 €.')]},
 {title:'Gemischte Aufgaben',short:'Transfer',intro:'Wähle selbst einen Rechenweg. Ein Bild, ein Verhältnis oder eine Rechnung kann zeigen, warum dein Ergebnis passt.',example:'',tasks:[
-q('Gleicher Stand?','Team Rot hat 18 von 24 Rätseln gelöst, Team Blau 24 von 32. Welches Team ist prozentual weiter? Gib auch den Anteil von Rot an.',[choose('Vergleich',['Rot','Blau','gleich weit'],'gleich weit'),num('Rot',75,'%')],'Vergleiche die Brüche mit demselben Nenner.','18/24 und 24/32 kürzen sich beide zu 3/4.'),
-q('Welche Größe verdoppelt sich?','Eine quadratische Karte wird von 4 cm auf 8 cm Seitenlänge vergrößert. Sage Fläche und Umfang der großen Karte voraus, bevor du prüfst.',[num('Fläche',64,'cm²'),num('Umfang',32,'cm')],'Eine Fläche lässt sich mit Quadraten auslegen. Der Umfang misst den Rand.','Aus 16 cm² werden 64 cm². Aus 16 cm Umfang werden 32 cm. Nur der Umfang verdoppelt sich.'),
-q('Was ist das Ganze?','Nach einem Verlust von 12 % enthält ein Tank 66 Liter. Wie viel war vorher darin? Wähle die passende Begründung.',[num('Vorher',75,'l'),choose('Begründung',['66 l entsprechen 88 % der Anfangsmenge.','12 % von 66 l sind verloren gegangen.','66 l entsprechen 112 % der Anfangsmenge.'],'66 l entsprechen 88 % der Anfangsmenge.')],'Schreibe den Anteil auf, der übrig blieb.','66 : 0,88 = 75 Liter.'),
-q('Zwei Zeiträume vergleichen','Für ein Projekt werden 1 200 € für 90 Tage zu 2 % jährlich angelegt. Eine zweite Anlage liefert 8 € in dieser Zeit. Welche bringt mehr, und wie groß ist der Unterschied? Nutze 30/360.',[choose('Mehr Zinsen',['erste Anlage','zweite Anlage','gleich viel'],'zweite Anlage'),num('Unterschied',2,'€')],'90 Tage entsprechen hier einem Vierteljahr.','Die erste Anlage liefert 1 200 × 0,02 × 90/360 = 6 €. Die zweite bringt 2 € mehr.')] }
+q('Zwei Rätselteams','Team Rot hat 18 von 24 Rätseln gelöst, Team Blau 24 von 32. Welches Team ist prozentual weiter? Gib auch den Anteil von Rot an.',[choose('Vergleich',['Rot','Blau','gleich weit'],'gleich weit'),num('Rot',75,'%')],'Vergleiche die Brüche mit demselben Nenner.','18/24 und 24/32 kürzen sich beide zu 3/4.'),
+q('Eine Karte vergrößern','Eine quadratische Karte wird von 4 cm auf 8 cm Seitenlänge vergrößert. Sage Fläche und Umfang der großen Karte voraus, bevor du prüfst.',[num('Fläche',64,'cm²'),num('Umfang',32,'cm')],'Eine Fläche lässt sich mit Quadraten auslegen. Der Umfang misst den Rand.','Aus 16 cm² werden 64 cm². Aus 16 cm Umfang werden 32 cm. Nur der Umfang verdoppelt sich.'),
+q('Was ist das Ganze?','Nach einem Verlust von 12 % enthält ein Tank 66 Liter. Wie viel war vorher darin? Wähle die passende Begründung.',[num('Vorher',75,'l'),choose('Begründung',['66 Liter entsprechen 88 % der Anfangsmenge.','12 % von 66 Litern sind verloren gegangen.','66 Liter entsprechen 112 % der Anfangsmenge.'],'66 Liter entsprechen 88 % der Anfangsmenge.')],'Schreibe den Anteil auf, der übrig blieb.','66 : 0,88 = 75 Liter.'),
+q('Zwei Zeiträume vergleichen','Für ein Projekt werden 1 200 € für 90 Tage zu 2 % jährlich angelegt. Eine zweite Anlage liefert 8 € in dieser Zeit. Welche bringt mehr, und wie groß ist der Unterschied? Jeder Monat zählt 30 Tage, das Jahr 360 Tage.',[choose('Mehr Zinsen',['erste Anlage','zweite Anlage','gleich viel'],'zweite Anlage'),num('Unterschied',2,'€')],'90 Tage entsprechen hier einem Vierteljahr.','Die erste Anlage liefert 1 200 × 0,02 × 90/360 = 6 €. Die zweite bringt 2 € mehr.')] }
 ];
 stations[1].tasks.push(q('Zwei Skalen verbinden','Der Doppelstreifen zeigt einen Speicher mit 64 GB. Wie viel ist bei der mittleren Marke und bei drei Vierteln belegt?',[num('Bei 50 %',32,'GB'),num('Bei 75 %',48,'GB')],'Von Marke zu Marke kommt immer dieselbe Menge hinzu.','Ein Schritt entspricht 16 GB. Zwei Schritte sind 32 GB, drei sind 48 GB.',{kind:'double',alt:'Obere Skala: 0, 25, 50, 75, 100 Prozent. Untere Skala: 0, 16, offen, offen, 64 GB.'}));
 stations[2].tasks.push(q('Was bleibt gleich?','In drei Beeten wachsen auf jeweils 30 % der Fläche Blumen. Die Blumenflächen sind 9, 18 und 27 m² groß. Finde zu jeder Blumenfläche die gesamte Beetfläche.',[num('Bei 9 m² Blumen',30,'m²'),num('Bei 18 m² Blumen',60,'m²'),num('Bei 27 m² Blumen',90,'m²')],'Von 30 % kommst du über 10 % auf 100 %.','Die Flächen sind 30, 60 und 90 m². Bei gleichem Prozentsatz verdoppelt sich mit dem Teil auch das Ganze.'));
@@ -62,12 +62,12 @@ stations[3].tasks.push(q('Einen Kreissektor einstellen','Für 45 % der Stimmen s
 stations[4].tasks.push(q('Ein Angebot formulieren','Erfinde ein Angebot mit 20 % Rabatt. Trage den alten und den neuen Preis ein und halte deinen Werbesatz im Erklärfeld fest.',[{...num('Alter Preis',0,'€'),positive:true},{...num('Neuer Preis',0,'€'),positive:true}],'Der neue Preis beträgt 80 % des alten.','Ein mögliches Angebot: Statt 50 € heute nur 40 €. Das sind 10 € oder 20 % Rabatt.'));
 
 const revisit={title:'Wiedersehen',intro:'Hier triffst du die Ideen in neuen Situationen. Wähle deinen Rechenweg selbst.',example:'',tasks:[
- q('Im Atelier','Ein Druck kostet regulär 45 €. Für die Ausstellung sinkt der Preis auf 60 % des regulären Preises. Was kostet er dort?',[num('Ausstellungspreis',27,'€')],'Welcher Anteil des ursprünglichen Preises gilt an der Kasse?','0,60 × 45 € = 27 €.'),
+ q('Im Atelier','Ein Druck kostet regulär 45 €. Für die Ausstellung ist der Druck auf 60 % herabgesetzt. Was kostet er dort?',[num('Ausstellungspreis',27,'€')],'Welcher Anteil des ursprünglichen Preises gilt an der Kasse?','0,60 × 45 € = 27 €.'),
  q('Der Bühnenplan','Ein quadratisches Podest mit einer Seitenlänge von 2 m wird mit dreifacher Seitenlänge gebaut. Wie groß werden die neue Fläche und der neue Umfang?',[num('Fläche',36,'m²'),num('Umfang',24,'m')],'Bestimme zuerst die neue Seitenlänge.','Die neue Seite misst 6 m. Die Fläche ist 6 × 6 = 36 m², der Umfang 4 × 6 = 24 m.'),
  q('Das Saatgut','Nach der Aussaat sind noch 84 g übrig. Das sind 70 % des vollen Beutels. Wie viel war anfangs darin?',[num('Voller Beutel',120,'g')],'Von 70 % auf 10 % und dann auf 100 %.','84 : 0,70 = 120 g.'),
  q('Das Klassenprojekt','Die Klasse legt 750 € für vier Monate zu 2,4 % Jahreszins an. Wie hoch sind die Zinsen für diesen Zeitraum?',[num('Zinsen',6,'€')],'Vier Monate sind ein Drittel eines Jahres.','750 × 0,024 × 4/12 = 6 €.')
 ]};
-stations[7].tasks.push(q('Ein Museumsbesuch','Eine Jahreskarte kostet regulär 52 €. Im November sinkt ihr Preis auf 75 % des regulären Preises. Was zahlt man im November?',[num('Novemberpreis',39,'€')],'Welche Größe auf dem Preisschild entspricht 100 %?','75 % von 52 € sind 39 €. Die Ersparnis beträgt 13 €.'));
+stations[7].tasks.push(q('Ein Museumsbesuch','Eine Jahreskarte kostet regulär 76 €. Im November ist die Jahreskarte auf 75 % reduziert. Was zahlt man im November?',[num('Novemberpreis',57,'€')],'Welche Größe auf dem Preisschild entspricht 100 %?','75 % von 76 € sind 57 €. Die Ersparnis beträgt 19 €.'));
 const reasoning=[
  ['Woran erkennst du den Anteil am Ganzen?','Ich habe mein Ganzes benannt.','Ich habe erklärt, wie ich den Anteil ablese oder umrechne.'],
  ['Wie passen die Schritte auf den beiden Skalen zusammen?','Ich habe die Menge bei 100 % bestimmt.','Ich habe auf beiden Skalen passende Schritte verwendet.'],
@@ -78,13 +78,13 @@ const reasoning=[
  ['Wie hängen Kapital, Jahreszinssatz und Laufzeit hier zusammen?','Ich habe Kapital und Zinsen unterschieden.','Ich habe den Zeitanteil berücksichtigt.']
 ];
 const explain=(entry,prompt,first,second)=>{entry.reasoning=[prompt,first,second];entry.askReason=true};
-explain(stations[4].tasks[0],'Warum haben die beiden Lampen verschiedene Endpreise?','Ich habe bei A erklärt, was vom Preis übrig bleibt.','Ich habe bei B erklärt, wofür die 30 % stehen.');
+explain(stations[4].tasks[0],'Wie bist du bei Lampe A und bei Lampe B vorgegangen?','Ich habe bei A erklärt, was vom Preis übrig bleibt.','Ich habe bei B erklärt, wofür die 30 % stehen.');
 explain(stations[4].tasks[4],'Wie lautet dein Werbesatz für dieses Angebot?','Mein Satz nennt den alten und den neuen Preis.','Die Ersparnis entspricht einem Fünftel des alten Preises.');
 explain(stations[3].tasks[3],'Wie hast du den Anteil in Grad umgerechnet?','Ich habe den Vollkreis mit 360° angesetzt.','Ich habe den Anteil von 360° bestimmt.');
 explain(stations[2].tasks[1],'Wie führen die beiden Wege zur gleichen Fläche?','Ich habe 35 % in kleinere Anteile zerlegt.','Ich habe den Dezimalfaktor mit der ganzen Fläche multipliziert.');
 const transferReasons=[
- ['Was vergleichst du bei den beiden Teams?','Ich habe zwei Anteile berechnet.','Ich habe erklärt, warum die Teamgrößen wichtig sind.'],
- ['Was ändert sich bei Fläche und Umfang unterschiedlich?','Ich habe die neue Seitenlänge verwendet.','Ich habe erklärt, warum Fläche und Umfang verschieden wachsen.'],
+ ['Was vergleichst du bei den beiden Teams?','Ich habe zwei Anteile berechnet.','Ich habe erklärt, warum die Gesamtzahl der Rätsel je Team wichtig ist.'],
+ ['Wie hast du Fläche und Umfang bestimmt?','Ich habe die neue Seitenlänge verwendet.','Ich habe erklärt, warum Fläche und Umfang verschieden wachsen.'],
  ['Wie kommst du von der Restmenge zur Anfangsmenge?','Ich habe die Restmenge ihrem Prozentanteil zugeordnet.','Ich habe von diesem Anteil auf 100 % zurückgerechnet.'],
  ['Wie hast du den Zeitraum berücksichtigt?','Ich habe zuerst die Jahreszinsen bestimmt.','Ich habe mit dem passenden Bruchteil eines Jahres gerechnet.'],
  ['Welchen Preis beschreibt das Angebot?','Ich habe den regulären Preis als Ganzes verwendet.','Ich habe Preis und Ersparnis auseinandergehalten.']
@@ -93,6 +93,11 @@ stations[7].tasks.forEach((t,k)=>explain(t,...transferReasons[k]));
 revisit.tasks.forEach((t,k)=>explain(t,...transferReasons[[4,1,2,3][k]]));
 const app=document.querySelector('#app');
 const ledger=new Map();
+function warnBeforeLeaving(event){
+ event.preventDefault();
+ event.returnValue=true;
+}
+function protectWork(){window.addEventListener('beforeunload',warnBeforeLeaving)}
 const fmt=x=>Number(x.toFixed(5)).toLocaleString('de-DE',{maximumFractionDigits:5});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const btn=(url,title,quiet=false)=>'<a class="button '+(quiet?'quiet':'')+'" href="'+url+'">'+title+'</a>';
@@ -110,32 +115,47 @@ function home(){
  function change(){const d=+den.value;fill.max=d;const a=+fill.value;document.querySelector('#labPic').innerHTML=band(100*a/d,d,a+' von '+d+' Teilen');const exact=(100*a/d).toFixed(2);document.querySelector('#labVal').textContent=a+'/'+d+(Math.abs(+exact-100*a/d)<1e-9?' = ':' ≈ ')+fmt(+exact)+' %'}
  den.onchange=change;fill.oninput=change;change();
 }
-function parseNumber(raw){
- const v=String(raw??'').trim().replace(',','.');
+function parseNumber(raw,unit=''){
+ let text=String(raw??'').trim();
+ if(unit&&text.endsWith(unit))text=text.slice(0,-unit.length).trim();
+ if(/^[+-]?[1-9]\d{0,2}(?:\.\d{3})+(?:,\d+)?$/.test(text))text=text.replaceAll('.','');
+ const v=text.replace(',','.');
  if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:\s*\/\s*[+-]?(?:\d+(?:\.\d*)?|\.\d+))?$/.test(v))return NaN;
  const [a,b]=v.split('/').map(Number);return b===undefined?a:b===0?NaN:a/b;
 }
-function correct(f,v){if(f.options)return v===f.value;const n=parseNumber(v);return Number.isFinite(n)&&(!f.decimal||!v.includes('/'))&&(!f.fraction||/^\d+\s*\/\s*\d+$/.test(v.trim()))&&Math.abs(n-f.value)<=(f.tolerance||0)+1e-8}
+function correct(f,v){if(f.options)return v===f.value;const n=parseNumber(v,f.unit);return Number.isFinite(n)&&(!f.decimal||!v.includes('/'))&&(!f.fraction||/^\d+\s*\/\s*\d+$/.test(v.trim()))&&Math.abs(n-f.value)<=(f.tolerance||0)+1e-8}
 function inputs(t,r){return t.fields.map((f,k)=>{
  const id='a'+k,v=r.values[k]??'';
  const control=f.options?'<select id="'+id+'"><option value="">Bitte wählen</option>'+f.options.map(o=>'<option '+(v===o?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select>':f.angle?'<input type="range" id="'+id+'" min="0" max="360" value="'+esc(v||0)+'"><output for="'+id+'">'+esc(v||0)+'°</output>':f.draw?'<input type="range" id="'+id+'" min="0" max="100" value="'+esc(v||0)+'"><output for="'+id+'">'+esc(v||0)+' %</output>':'<input type="text" autocomplete="off" id="'+id+'" inputmode="'+(f.fraction?'text':'decimal')+'" value="'+esc(v)+'">';
- return '<div><label for="'+id+'">'+esc(f.label)+'</label><div class="field">'+control+(!f.draw&&!f.angle&&f.unit?'<span class="unit">'+f.unit+'</span>':'')+'</div>'+(f.angle?'<label for="angleNumber">Winkel direkt eingeben (Grad)</label><div class="angle-tools"><button type="button" id="less" aria-label="Ein Grad weniger">−1°</button><input id="angleNumber" type="number" min="0" max="360" step="1" value="'+esc(v||0)+'"><button type="button" id="more" aria-label="Ein Grad mehr">+1°</button></div><div id="angle" class="pie" aria-label="Eingestellter Sektor" role="img" style="--sweep:'+Number(v||0)+'deg"></div>':f.draw?'<div id="drawn">'+band(Number(v)||0,5,'Markierter Anteil')+'</div>':'')+'</div>'
+ return '<div><label for="'+id+'">'+esc(f.label)+'</label><div class="field">'+control+(!f.draw&&!f.angle&&f.unit?'<span class="unit">'+f.unit+'</span>':'')+'</div>'+(f.angle?'<label for="angleNumber">Winkel direkt eingeben (Grad)</label><div class="angle-tools"><button type="button" id="less" aria-label="Ein Grad weniger">−1°</button><input id="angleNumber" type="number" min="0" max="360" step="1" value="'+esc(v||0)+'"><button type="button" id="more" aria-label="Ein Grad mehr">+1°</button></div><div id="angle" class="pie" aria-label="Eingestellter Sektor" role="img" style="--sweep:'+Number(v||0)+'deg"></div>':f.draw?'<label for="percentNumber">Anteil in Prozent eingeben</label><input id="percentNumber" type="number" min="0" max="100" step="1" value="'+esc(v||0)+'"><div id="drawn">'+band(Number(v)||0,5,'Markierter Anteil')+'</div>':'')+'</div>'
  }).join('')}
 const gate=q('Kurzcheck','Im Bus A sind 18 von 30 Plätzen belegt, im Bus B 24 von 40. Gib beide Prozentsätze an. In welchem Bus sind mindestens 60 % belegt? Wähle dann die passende Begründung.',[num('Bus A',60,'%'),num('Bus B',60,'%'),choose('Mindestens 60 %',['nur A','nur B','beide','keiner'],'beide'),choose('Mein Grund',['In B sitzen sechs Personen mehr.','Beide Brüche lassen sich auf 3/5 kürzen.','Bus A hat weniger freie Plätze.','Gleiche Differenzen ergeben gleiche Anteile.'],'Beide Brüche lassen sich auf 3/5 kürzen.')],'Stelle für jeden Bus den Bruch „belegte Plätze / alle Plätze“ auf.','18/30 und 24/40 ergeben beide 3/5, also genau 60 %.');
-function doubleScale(percent,amount,fill){
- const marks=items=>'<div class="marks">'+items.map((n,k)=>'<span style="left:'+100*k/(items.length-1)+'%">'+esc(n)+'</span>').join('')+'</div>';
- return '<figure class="ruler" role="img" aria-label="'+esc('Prozentskala: '+percent.join(', ')+'. Mengenskala: '+amount.join(', '))+'">'+marks(percent)+'<div class="rail" style="--step:'+100/(percent.length-1)+'%;--filled:'+fill+'%"></div>'+marks(amount)+'</figure>';
+gate.reasoning=['Was zeigt dein Vergleich?','Ich habe beide Anteile bestimmt.','Ich habe meine Wahl begründet.'];
+function guideFor(t,i){return t.reasoning||reasoning[i]}
+function doubleScale(percent,amount,fill,positions=percent.map((_,k)=>100*k/(percent.length-1))){
+ const marks=items=>'<div class="marks">'+items.map((n,k)=>'<span style="left:'+positions[k]+'%">'+esc(n)+'</span>').join('')+'</div>';
+ return '<figure class="ruler" role="img" aria-label="'+esc('Prozentskala: '+percent.join(', ')+'. Mengenskala: '+amount.join(', '))+'">'+marks(percent)+'<div class="rail" style="--step:'+(positions.length===3&&positions[1]!==50?100:100/(percent.length-1))+'%;--filled:'+fill+'%"></div>'+marks(amount)+'</figure>';
+}
+function reverseStrip(i,j){
+ const settings={'2:3':[45,'27 MB','? MB'],'4:1':[85,'68 €','? €'],'7:2':[88,'66 Liter','? Liter']};
+ const row=settings[key(i,j)];
+ if(!row)return '';
+ const [share,part,whole]=row;
+ return doubleScale(['0 %',share+' %','100 %'],['0',part,whole],share,[0,share,100]);
 }
 function questionSet(i){return i===8?revisit:i===-1?{title:'Kurzcheck',intro:'Versuche die Aufgabe zuerst selbst.',example:'',tasks:[gate]}:stations[i]}
 function task(i,j){
  const isGate=i===-1,s=questionSet(i),t=s.tasks[j],r=record(i,j);
- const guide=t.reasoning||reasoning[i]||['Was zeigt dein Vergleich?','Ich habe beide Anteile bestimmt.','Ich habe meine Wahl begründet.'];
+ const guide=guideFor(t,i);
  const visual=t.visual?.kind==='double'?doubleScale(['0 %','25 %','50 %','75 %','100 %'],['0 GB','16 GB','?','?','64 GB'],25):i===1&&j===1?doubleScale(['0 %','25 %','50 %','75 %','100 %'],['0 GB','?','?','?','56 GB'],75):t.visual?.kind==='strip'?band(t.visual.percent,t.visual.parts,t.visual.alt):t.visual?.kind==='pie'?'<div role="img" aria-label="'+esc(t.visual.alt)+'" class="pie" style="--sweep:'+t.visual.percent+'%"></div>':'';
  app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a> / '+esc(s.title)+'</div><div class="taskhead"><div class="kicker">'+(isGate?'Einstieg':'Aufgabe '+(j+1)+' von '+s.tasks.length)+'</div><h1 style="font-size:clamp(32px,4vw,49px)">'+esc(t.title)+'</h1></div><div class="work"><section class="card"><p>'+esc(t.prompt)+'</p>'+visual+'<form id="solve"><div class="fields">'+inputs(t,r)+'</div><div class="reason-box"><label for="reason">'+esc(guide[0])+(t.askReason?'':' (freiwillig)')+'</label><textarea id="reason" rows="2">'+esc(r.reason)+'</textarea>'+(t.askReason?'<label><input id="oral" type="checkbox" '+(r.oral?'checked':'')+'> Ich habe meinen Weg laut erklärt.</label>':'')+'</div><div class="actions"><button>Antwort prüfen</button><button type="button" class="quiet" id="hint">Ich bin unsicher</button></div></form><div id="msg" aria-live="polite"></div><div id="help"></div><div id="next"></div></section><aside class="panel"><h3>'+esc(s.title)+'</h3><details id="example"><summary>Erklärung und Beispiel</summary><p>'+esc(s.intro)+'</p><strong>'+esc(s.example)+'</strong></details>'+(!isGate?'<h3 class="mt">Aufgaben</h3><nav class="navtask">'+s.tasks.map((_,k)=>'<a aria-label="Aufgabe '+(k+1)+'" '+(k===j?'aria-current="step"':'')+' href="'+url(i,k)+'">'+(k+1)+(ledger.get(key(i,k))?.done?' ✓':'')+'</a>').join('')+'</nav>':'')+'</aside></div>';
  const el=id=>document.getElementById(id);
- function save(){const vals=t.fields.map((_,k)=>el('a'+k).value);r.values=vals;r.reason=el('reason').value;r.oral=!!el('oral')?.checked}
- function support(label){if(!r.support.includes(label))r.support.push(label)}
- t.fields.forEach((f,k)=>{el('a'+k).oninput=()=>{save();if(f.angle){el('angleNumber').value=r.values[k];document.querySelector('output').value=r.values[k]+'°';el('angle').style.setProperty('--sweep',r.values[k]+'deg')}if(f.draw){document.querySelector('output').value=r.values[k]+' %';el('drawn').innerHTML=band(+r.values[k],5,'Markierter Anteil '+r.values[k]+' %')}}});el('reason').oninput=save;
+ function save(){protectWork();const vals=t.fields.map((_,k)=>el('a'+k).value);r.values=vals;r.reason=el('reason').value;r.oral=!!el('oral')?.checked}
+ function support(label){protectWork();if(!r.support.includes(label))r.support.push(label)}
+ t.fields.forEach((f,k)=>{el('a'+k).oninput=()=>{save();if(f.angle){el('angleNumber').value=r.values[k];document.querySelector('output').value=r.values[k]+'°';el('angle').style.setProperty('--sweep',r.values[k]+'deg')}if(f.draw){el('percentNumber').value=r.values[k];document.querySelector('output').value=r.values[k]+' %';el('drawn').innerHTML=band(+r.values[k],5,'Markierter Anteil '+r.values[k]+' %')}}});el('reason').oninput=save;
+ if(el('percentNumber')){
+  el('percentNumber').oninput=()=>{const number=el('percentNumber');if(number.value!==''&&number.validity.valid){el('a0').value=number.value;el('a0').oninput()}}
+ }
  if(el('angleNumber')){
   const slider=el('a0'),number=el('angleNumber');
   function setAngle(value){slider.value=value;slider.oninput()}
@@ -147,7 +167,7 @@ function task(i,j){
  function message(v,ok=false){el('msg').innerHTML='<div class="feed '+(ok?'ok':'')+'">'+v+'</div>'}
  function onward(){el('next').innerHTML='<div class="actions">'+(isGate?btn((r.outcome==='selbstständig'?url(7,1):url(0,0)),r.outcome==='selbstständig'?'Zu den gemischten Aufgaben →':'Mit den Grundlagen üben →'):j+1<s.tasks.length?btn(url(i,j+1),'Nächste Aufgabe →'):i>=0&&i+1<stations.length?btn(url(i+1,0),'Nächste Station →'):btn('#bilanz','Zum Lernzettel →'))+btn('#bilanz','Lernzettel',true)+'</div>'}
  function showSolution(){support('Lösung gesehen');r.revealed=true;message(esc(t.solution));onward()}
- function showHint(){support('Hinweis');el('help').innerHTML='<div class="note">'+esc(t.hint)+'</div><button class="quiet" id="solution">Lösungsweg ansehen</button>';el('solution').onclick=showSolution}
+ function showHint(){support('Hinweis');el('help').innerHTML='<div class="note">'+esc(t.hint)+reverseStrip(i,j)+'</div><button class="quiet" id="solution">Lösungsweg ansehen</button>';el('solution').onclick=showSolution}
  el('hint').onclick=showHint;el('example').ontoggle=()=>{if(el('example')?.open)support('Beispiel')};
  function success(){
  message('<strong>Das stimmt.</strong> '+esc(t.solution),true);
@@ -158,29 +178,31 @@ function task(i,j){
  }else el('help').innerHTML='';
  onward()
 }
- el('solve').onsubmit=e=>{e.preventDefault();save();if(t.askReason&&!r.reason.trim()&&!r.oral){message('Erkläre deinen Weg in einem Satz oder sprich ihn laut aus und setze das Häkchen.');el('reason').focus();return}if(r.values.some((v,k)=>!v.trim()||!t.fields[k].options&&!Number.isFinite(parseNumber(v)))){message('Ergänze bitte alle Felder mit einer Auswahl oder einer gültigen Zahl.');return}
+ el('solve').onsubmit=e=>{e.preventDefault();save();if(t.askReason&&!r.reason.trim()&&!r.oral){message('Erkläre deinen Weg in einem Satz oder sprich ihn laut aus und setze das Häkchen.');el('reason').focus();return}if(r.values.some((v,k)=>!v.trim()||!t.fields[k].options&&!Number.isFinite(parseNumber(v,t.fields[k].unit)))){message('Ergänze bitte alle Felder mit einer Auswahl oder einer gültigen Zahl.');return}
  if(!r.first)r.first=[...r.values];r.attempts++;
- const ok=t.fields[0].positive?r.values.every(v=>parseNumber(v)>0)&&Math.abs(parseNumber(r.values[1])/parseNumber(r.values[0])-(i===4?0.8:0.3))<1e-9:t.fields.every((f,k)=>correct(f,r.values[k]));
+ const numbers=r.values.map((v,k)=>parseNumber(v,t.fields[k].unit));
+ const ok=t.fields[0].positive?numbers.every(n=>n>0)&&Math.abs(numbers[1]/numbers[0]-(i===4?0.8:0.3))<1e-9:t.fields.every((f,k)=>correct(f,r.values[k]));
  if(ok){r.final=[...r.values];if(!r.done)r.outcome=r.support.length?'mit '+r.support.join(', '):r.attempts===1?'selbstständig':'nach Korrektur';r.done=true;success()}else{
- const values=r.values.map(parseNumber);
- const question=diagnosis(i,j,values);
+ const question=diagnosis(i,j,numbers);
  const invalid=t.fields.filter((f,k)=>!f.positive&&!correct(f,r.values[k])).map(f=>f.label);
- if(question){
+ if(question && !r.asked?.includes(question.prompt)){
+  (r.asked??=[]).push(question.prompt);
   message('Schau noch einmal auf deine erste Rechnung.');
   support('Zwischenfrage');
-  el('help').innerHTML='<div class="note"><label for="probe">'+esc(question.prompt)+'</label><input id="probe" type="text" inputmode="decimal"> <button id="probeBtn">Antwort prüfen</button></div>';
+  el('help').innerHTML='<div class="note"><label for="probe">'+esc(question.prompt)+'</label>'+(question.options?'<select id="probe"><option value="">Bitte wählen</option>'+question.options.map(x=>'<option>'+esc(x)+'</option>').join('')+'</select>':'<input id="probe" type="text" inputmode="decimal">')+' <button id="probeBtn">Antwort prüfen</button></div>';
   el('probeBtn').onclick=()=>{
    const answer=el('probe').value, n=parseNumber(answer);
-   if(!Number.isFinite(n)){el('probe').focus();return}
-   const match=Math.abs(n-question.key)<1e-8;
+   if(!answer.trim()||(!question.options&&!Number.isFinite(n))){el('probe').focus();return}
+   const match=question.options?answer===question.key:Math.abs(n-question.key)<1e-8;
    (r.probes??=[]).push({prompt:question.prompt,answer,match});
    el('help').innerHTML='<div class="note">'+(match?'Das stimmt. ':esc(question.explain)+' ' )+'Überarbeite jetzt deine Preise oder Mengen.</div>';
    if(!match)support('Hinweis');
   };
  }else{
   const feedback=t.fields.some((f,k)=>f.decimal&&r.values[k].includes('/'))?'Im Dezimalfeld wird eine Zahl in Dezimalschreibweise gesucht. Teile den Zähler durch den Nenner.':t.hint;
-  support('Rückmeldung');
-  message((invalid.length?'Prüfe: '+esc(invalid.join(', '))+'. ':'')+esc(feedback));
+  el('help').replaceChildren();
+  message(invalid.length?'Prüfe das Feld „'+esc(invalid.join('“, „'))+'“.':'Prüfe das Verhältnis deiner beiden Angaben.');
+  if(r.attempts>1){showHint();if(feedback!==t.hint)el('help').querySelector('.note').textContent=feedback}
  }
  }
 
@@ -189,25 +211,30 @@ function task(i,j){
 }
 function diagnosis(i,j,v){
  if(i===2&&j===2)return {prompt:'Welche Strecke entspricht hier 100 % (in km)?',key:32,explain:'Die vollständige Strecke misst 32 km.'};
+ const reference=(prompt,key,explain)=>({prompt,key,options:['Anfangswert','Endwert'],explain});
+ if(i===4&&j===1&&v[0]===78.2)return reference('Auf welchen Preis beziehen sich die 15 % Rabatt?','Anfangswert','Der Rabatt ist ein Anteil des Preises vor der Senkung.');
+ if(i===5&&j===2&&v[0]===62.4)return reference('Auf welchen Preis beziehen sich die 20 % Erhöhung?','Anfangswert','Die Erhöhung bezieht sich auf den ursprünglichen Kurspreis.');
+ if(i===7&&j===2&&v[0]===73.92)return reference('Welche Wassermenge ist die Bezugsgröße für den Verlust?','Anfangswert','Der Verlust wird auf die Menge vor der Entnahme bezogen.');
  if(i!==4||j!==0)return null;
  const [a,b]=v;
  if(a===b&&a===56)return {prompt:'Von je 100 € Ausgangspreis: Wie viele Euro zahlt man bei Angebot B?',key:30,explain:'Bei B kostet die Lampe noch 30 von je 100 €.'};
  if(a===b&&a===24)return {prompt:'Von je 100 € Ausgangspreis: Wie viele Euro bleiben bei Angebot A zu zahlen?',key:70,explain:'Bei A fallen 30 von je 100 € weg. Es bleiben 70 €.'};
- if(a===24&&b===56)return {prompt:'Bei welcher Lampe sind 30 % die Ersparnis? Gib 1 für A oder 2 für B ein.',key:1,explain:'Bei A bezeichnen 30 % die Ersparnis, bei B den Preisanteil.'};
- if(a===50&&b===30||a===40&&b===30)return {prompt:'Wie viel Euro sind 10 % des Ausgangspreises?',key:8,explain:'Ein Zehntel von 80 € sind 8 €.'};
+ if(a===24&&b===56)return {prompt:'Bei welcher Lampe sind 30 % die Ersparnis?',options:['Lampe A','Lampe B'],key:'Lampe A',explain:'Bei A bezeichnen 30 % die Ersparnis, bei B den Preisanteil.'};
+ if(a===50&&b===30)return {prompt:'Wie viel Euro sind 10 % des Ausgangspreises?',key:8,explain:'Ein Zehntel von 80 € sind 8 €.'};
+ if(a===56)return {prompt:'Wie viel Prozent bleiben bei Lampe B zu zahlen?',key:30,explain:'Bei B steht der ausgezeichnete Anteil für den neuen Preis.'};
  return {prompt:'Wie hoch ist der Rabatt für A in Euro?',key:24,explain:'Drei Zehntel von 80 € ergeben 24 € Rabatt.'};
 }
 function summary(){
  const rows=[...ledger.entries()].filter(([,r])=>r.first||r.support.length||r.reason||r.oral);
  const line=v=>'<br><small>'+esc(v)+'</small>';
  const body=rows.map(([id,r])=>{
-  const [i,j]=id.split(':').map(Number),t=questionSet(i).tasks[j],guide=t.reasoning||reasoning[i]||[];
+  const [i,j]=id.split(':').map(Number),t=questionSet(i).tasks[j],guide=guideFor(t,i);
   const expression=r.reason?line(r.reason):r.oral?line('Mündliche Erklärung selbst angegeben'):'';
   const reflections=(r.checklist||[]).map((answer,k)=>answer?line('Selbsteinschätzung: '+guide[k+1]+' '+answer):'').join('');
   const probes=(r.probes||[]).map(p=>line(p.prompt+' → '+p.answer+' ('+(p.match?'richtig':'erneut prüfen')+')')).join('');
   return '<tr><td>'+esc(t.title)+expression+reflections+'</td><td>'+esc(r.done?r.outcome:r.revealed?'Lösung angesehen':r.support.join(', ')||'in Arbeit')+(r.first?line('Erster Versuch: '+r.first.join(' · ')):'')+probes+(r.final?line('Geprüfte Antwort: '+r.final.join(' · ')):'')+'</td></tr>';
  }).join('');
- app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a></div><h1>Mein Lernzettel</h1><p>Deine Versuche, Rechenwege und Hilfen aus dieser Sitzung.</p>'+(body?'<table><thead><tr><th>Aufgabe</th><th>Ergebnis</th></tr></thead><tbody>'+body+'</tbody></table>':'<p>Dein Lernzettel füllt sich, sobald du Aufgaben bearbeitest.</p>')+'<div class="actions noprint"><button id="print">Drucken</button>'+btn('#wiedersehen','Aufgaben zum Wiedersehen',true)+'</div>';document.getElementById('print').onclick=()=>window.print()
+ app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a></div><h1>Mein Lernzettel</h1><p>Deine Versuche, Rechenwege und Hilfen aus dieser Sitzung.</p>'+(body?'<table><thead><tr><th>Aufgabe</th><th>Ergebnis</th></tr></thead><tbody>'+body+'</tbody></table>':'<p>Dein Lernzettel füllt sich, sobald du Aufgaben bearbeitest.</p>')+'<div class="actions noprint"><button id="print">Drucken</button></div>';document.getElementById('print').onclick=()=>window.print()
 }
 function route(){let h=location.hash.slice(1);if(h==='bilanz')summary();else if(h==='kurzcheck')task(-1,0);else if(/^wiedersehen(?:\/[1-4])?$/.test(h))task(8,Number(h.split('/')[1]||1)-1);else{const m=/^station\/(\d+)\/(\d+)$/.exec(h),i=m?+m[1]-1:-1,j=m?+m[2]-1:-1;if(stations[i]?.tasks[j])task(i,j);else home()}window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
