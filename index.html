@@ -12,7 +12,7 @@
 .mini-lesson .bar{max-width:300px;height:22px}
 .mini-lesson .scale{max-width:300px}
 .mini-lesson .pie{width:70px;height:70px}
-button[hidden]{display:none}</style></head><body><header><div class="identity"><a class="brand" href="#"><b>%</b> Prozentwerkstatt</a><small class="release">Version <time id="release-version" datetime="2026-11-30T15:17:56Z">2026.11.30-161756 MEZ</time></small></div><a class="button right quiet" href="#bilanz">Mein Lernzettel</a></header><main id="app" class="wrap"></main><footer>Mathematik · Klasse 7 · Diese Sitzung läuft auf deinem Gerät. <span id="storage-note">Dein Lernzettel bleibt beim Neuladen in diesem Tab erhalten.</span></footer><script>
+button[hidden]{display:none}.warmup{margin:0 0 1.2rem;padding:.75rem 1rem;border:1px solid #dcb4c8;border-radius:8px}.warmup summary{cursor:pointer;font-weight:650}.warmup form{margin-top:.7rem}.warmup button{margin-top:.6rem}.warmup p:empty{display:none}</style></head><body><header><div class="identity"><a class="brand" href="#"><b>%</b> Prozentwerkstatt</a><small class="release">Version <time id="release-version" datetime="2026-11-30T18:34:03Z">2026.11.30-193403 MEZ</time></small></div><a class="button right quiet" href="#bilanz">Mein Lernzettel</a></header><main id="app" class="wrap"></main><footer>Mathematik · Klasse 7 · Diese Sitzung läuft auf deinem Gerät. <span id="storage-note">Dein Lernzettel bleibt beim Neuladen in diesem Tab erhalten.</span></footer><script>
 // Numeric fields accept German decimals and fractions. Choices use the same options for every learner.
 const num=(label,value,unit='',tolerance=0)=>({label,value,unit,tolerance});
 const choose=(label,options,value)=>({label,options,value});
@@ -276,12 +276,26 @@ function explanationOnRequest(i,j){
 function helpUsed(i,j,r){
  return explanationOnRequest(i,j)?r.support:['Kurzerklärung',...r.support];
 }
+const warmups={
+ '0:0':['Ein Riegel hat zehn gleich große Stücke. Drei sind dunkel. Wie viel Prozent sind dunkel?',30,'%','Ein Stück von zehn entspricht 10 %.','Drei Stücke sind 3 × 10 % = 30 %.'],
+ '1:0':['Eine Datei ist 80 MB groß. Die Hälfte ist geladen. Wie viele MB sind das?',40,'MB','Teile die ganze Datei in zwei gleich große Teile.','80 MB geteilt durch 2 sind 40 MB.'],
+ '2:0':['Von 100 Plätzen sind 20 besetzt. Wie viel Prozent sind besetzt?',20,'%','Prozent bedeutet „von hundert“.','20 von 100 Plätzen sind 20 %.'],
+ '3:0':['Ein Kreis hat 360°. Wie viele Grad hat ein Halbkreis?',180,'°','Zwei Halbkreise ergeben einen ganzen Kreis.','360° geteilt durch 2 sind 180°.'],
+ '4:2':['Ein Spiel kostet 50 €. Du sparst 10 €. Wie viel zahlst du?',40,'€','Ziehe die Ersparnis vom alten Preis ab.','50 € weniger 10 € sind 40 €.'],
+ '5:0':['Ein Fahrrad kostet 200 €. Der Preis steigt um 10 %. Um wie viele Euro steigt er?',20,'€','10 % sind ein Zehntel des alten Preises.','200 € geteilt durch 10 sind 20 € mehr.'],
+ '6:0':['Du legst 100 € für ein Jahr zu 5 % an. Wie viele Euro Zinsen bekommst du?',5,'€','5 % bedeutet fünf von hundert.','Für 100 € bekommst du in einem Jahr 5 € Zinsen.']
+};
+function warmupBox(w,r){
+ if(!w)return '';
+ return '<details class="warmup" id="warmup" '+(r.warmAnswer?'open':'')+'><summary>Erst eine leichte Aufgabe probieren</summary><form id="warm-form"><label for="warm-answer">'+esc(w[0])+'</label><div class="field"><input id="warm-answer" inputmode="decimal" autocomplete="off" value="'+esc(r.warmAnswer||'')+'"><span class="unit">'+esc(w[2])+'</span></div><button class="quiet">Leichte Aufgabe prüfen</button><p id="warm-feedback" aria-live="polite"></p></form></details>';
+}
 function task(i,j,step=null){
+ const warmup=warmups[key(i,j)];
  const isGate=i===-1,s=questionSet(i),t=s.tasks[j],r=record(i,j);
  if(step!==null&&!r.roundState){r.roundState='opened';protectWork()}
  const guide=guideFor(t,i);
  const visual=t.visual?.kind==='double'?doubleScale(['0 %','25 %','50 %','75 %','100 %'],['0 GB','16 GB','?','?','64 GB'],25):i===1&&j===1?doubleScale(['0 %','25 %','50 %','75 %','100 %'],['0 GB','?','?','?','56 GB'],75):t.visual?.kind==='strip'?band(t.visual.percent,t.visual.parts,t.visual.alt):t.visual?.kind==='pie'?'<div role="img" aria-label="'+esc(t.visual.alt)+'" class="pie" style="--sweep:'+t.visual.percent+'%"></div>':'';
- app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a> / '+esc(s.title)+'</div><div class="taskhead"><div class="kicker">'+(step!==null?'Startrunde · '+(step+1)+' von '+startRound.length:isGate?'Einstieg':'Aufgabe '+(j+1)+' von '+s.tasks.length)+'</div><h1 style="font-size:clamp(32px,4vw,49px)">'+esc(t.title)+'</h1></div><div class="work"><section class="card"><p class="prompt">'+esc(t.prompt)+'</p>'+visual+lessonBox(t.lesson,explanationOnRequest(i,j))+'<form id="solve"><div class="fields">'+inputs(t,r)+'</div><div class="reason-box"><label for="reason">'+esc(guide[0])+(t.askReason?'':' (freiwillig)')+'</label><textarea id="reason" rows="2">'+esc(r.reason)+'</textarea>'+(t.askReason?'<label><input id="oral" type="checkbox" '+(r.oral?'checked':'')+'> Ich habe meinen Weg laut erklärt.</label>':'')+'</div><div class="actions"><button>Antwort prüfen</button><button type="button" class="quiet" id="hint">Ich bin unsicher</button></div></form><div id="msg" aria-live="polite"></div><div id="help"></div><div id="next"></div></section><aside class="panel"><h3>'+esc(s.title)+'</h3><details id="example"><summary>Überblick zur Station</summary><p>'+esc(s.intro)+'</p><strong>'+esc(s.example)+'</strong></details>'+(step!==null?'<div class="actions">'+'<button type="button" class="quiet" id="skip-step">Aufgabe überspringen</button>'+'</div>':!isGate?'<h3 class="mt">Aufgaben</h3><nav class="navtask">'+s.tasks.map((_,k)=>'<a aria-label="Aufgabe '+(k+1)+'" '+(k===j?'aria-current="step"':'')+' href="'+url(i,k)+'">'+(k+1)+(ledger.get(key(i,k))?.done?' ✓':'')+'</a>').join('')+'</nav>':'')+'</aside></div>';
+ app.innerHTML='<div class="crumbs"><a href="#">Alle Stationen</a> / '+esc(s.title)+'</div><div class="taskhead"><div class="kicker">'+(step!==null?'Startrunde · '+(step+1)+' von '+startRound.length:isGate?'Einstieg':'Aufgabe '+(j+1)+' von '+s.tasks.length)+'</div><h1 style="font-size:clamp(32px,4vw,49px)">'+esc(t.title)+'</h1></div><div class="work"><section class="card"><p class="prompt">'+esc(t.prompt)+'</p>'+visual+lessonBox(t.lesson,explanationOnRequest(i,j))+warmupBox(warmup,r)+'<form id="solve"><div class="fields">'+inputs(t,r)+'</div><div class="reason-box"><label for="reason">'+esc(guide[0])+(t.askReason?'':' (freiwillig)')+'</label><textarea id="reason" rows="2">'+esc(r.reason)+'</textarea>'+(t.askReason?'<label><input id="oral" type="checkbox" '+(r.oral?'checked':'')+'> Ich habe meinen Weg laut erklärt.</label>':'')+'</div><div class="actions"><button>Antwort prüfen</button><button type="button" class="quiet" id="hint">Ich bin unsicher</button></div></form><div id="msg" aria-live="polite"></div><div id="help"></div><div id="next"></div></section><aside class="panel"><h3>'+esc(s.title)+'</h3><details id="example"><summary>Überblick zur Station</summary><p>'+esc(s.intro)+'</p><strong>'+esc(s.example)+'</strong></details>'+(step!==null?'<div class="actions">'+'<button type="button" class="quiet" id="skip-step">Aufgabe überspringen</button>'+'</div>':!isGate?'<h3 class="mt">Aufgaben</h3><nav class="navtask">'+s.tasks.map((_,k)=>'<a aria-label="Aufgabe '+(k+1)+'" '+(k===j?'aria-current="step"':'')+' href="'+url(i,k)+'">'+(k+1)+(ledger.get(key(i,k))?.done?' ✓':'')+'</a>').join('')+'</nav>':'')+'</aside></div>';
  const el=id=>document.getElementById(id);
  const skip=el('skip-step');
  if(skip){
@@ -320,6 +334,17 @@ function task(i,j,step=null){
  el('next').innerHTML='<div class="actions">'+(isGate?btn((r.outcome==='selbstständig'?url(7,1):url(0,0)),r.outcome==='selbstständig'?'Zu den gemischten Aufgaben →':'Mit den Grundlagen üben →'):j+1<s.tasks.length?btn(url(i,j+1),'Nächste Aufgabe →'):i>=0&&i+1<stations.length?btn(url(i+1,0),'Nächste Station →'):btn('#bilanz','Zum Lernzettel →'))+btn('#bilanz','Lernzettel',true)+'</div>'}
  function showSolution(){support('Lösung gesehen');r.revealed=true;message(esc(t.solution));onward()}
  function showHint(){delete r.pending;delete r.probeDraft;support('Hinweis');el('help').innerHTML='<div class="note">'+esc(t.hint)+reverseStrip(i,j)+'</div><button class="quiet" id="solution">Lösungsweg ansehen</button>';el('solution').onclick=()=>{resumeWork();showSolution()}}
+ if(warmup){
+  const input=el('warm-answer'),feedback=el('warm-feedback');
+  function warmFeedback(){
+   const value=parseNumber(input.value,warmup[2]);
+   feedback.textContent=!input.value.trim()?'Gib zuerst eine Zahl ein.':value===warmup[1]?'Das stimmt. '+warmup[4]+' Jetzt kannst du die Hauptaufgabe versuchen.':'Versuche es noch einmal. '+warmup[3];
+  }
+  el('warmup').querySelector('summary').onclick=()=>{if(!el('warmup').open){resumeWork();support('leichter Übung')}};
+  input.oninput=()=>{resumeWork();support('leichter Übung');r.warmAnswer=input.value;r.warmChecked=false;feedback.textContent=''};
+  el('warm-form').onsubmit=e=>{e.preventDefault();resumeWork();support('leichter Übung');r.warmAnswer=input.value;r.warmChecked=true;warmFeedback()};
+  if(r.warmChecked)warmFeedback();
+ }
  const taskExample=el('task-example');
  taskExample.ontoggle=()=>{if(taskExample.open){resumeWork();support('Aufgabenbeispiel')}};
  el('hint').onclick=()=>{resumeWork();showHint()};el('example').ontoggle=()=>{if(el('example')?.open){resumeWork();support('Stationsüberblick')}};
