@@ -1,12 +1,12 @@
 # A mathematics trainer for Grade 7
 
-**White paper · Draft 0.2 for review · 30 November 2026**
+**White paper · Draft 0.3 for review · 30 November 2026**
 
 A student calculates two prices correctly and then says both shops charge in proportion to the length bought. What should a trainer ask next? More arithmetic would give the student practice at something they have already done. Asking them to reconcile their calculations with their claim would tell us what they understand about proportionality.
 
-We propose a trainer built around such decisions. Each lesson takes up one mathematical question, introduces the ideas needed to tackle it, gives practice, and returns to the question in a new setting. A topic author supplies the mathematics and the feedback. The framework supplies a familiar path through the lesson. **The first pilot topic is open.** The two sketches below test the design against different kinds of mathematics. Either, both, or neither may feature in the eventual collection.
+We propose a trainer built around such decisions. Each lesson takes up one mathematical question, introduces the ideas needed to tackle it, gives practice, and returns to the question in a new setting. A topic author supplies the mathematics and the feedback. The framework supplies a familiar path through the lesson. **The first pilot topic is percentages and simple interest.** The German prototype is available in [the Prozentwerkstatt](docs/index.html). The two sketches below test the design against different kinds of mathematics. Either, both, or neither may feature in the eventual collection.
 
-**Proposed pilot setting.** The working assumption is a German-language lesson for Year 7 at a Gymnasium in North Rhine-Westphalia. A student works independently while an adult observes and records any intervention. The repository maintainer coordinates topic authors and reviewers. Before selecting a topic, check the school’s teaching sequence against the NRW mathematics curriculum and ask which prerequisites the class has encountered. The English prompts below are editorial copy for review. [NRW mathematics curriculum, Gymnasium G9, Heft 3401 (2019)](https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_m_klp_3401_2019_06_23_0.pdf)
+**Proposed pilot setting.** The working assumption is a German-language lesson for Year 7 at a Gymnasium in North Rhine-Westphalia. A student works independently while an adult observes and records any intervention. The repository maintainer coordinates topic authors and reviewers. Before selecting a topic, check the school’s teaching sequence against the NRW mathematics curriculum and ask which prerequisites the class has encountered. The English prompts below are editorial copy for review. Before the observed session, have a German-speaking teacher familiar with the class review the student prompts and feedback, particularly *um*, *auf*, *Prozentwert*, and *Prozentsatz*. [NRW mathematics curriculum, Gymnasium G9, Heft 3401 (2019)](https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_m_klp_3401_2019_06_23_0.pdf)
 
 ## 1. What a student experiences
 
@@ -41,13 +41,15 @@ EEF recommendations 1–3 support checking prior knowledge, connecting represent
 
 ### Example A · When does doubling the length double the price?
 
+The curricular connection is proportional relationships, especially the constant quotient across representations (NRW G9, first stage, Functions).
+
 > Shop A charges €2 per metre. Shop B charges €1 per metre plus €3 per order. Three metres cost €6 at either shop. What would **one order of six metres** cost at each?
 
 Capture the two predictions before displaying any explanation choices. Keep the student’s initial response visible during the follow-up.
 
 | Response | Input | Next prompt | Interpretation and action |
 | --- | --- | --- | --- |
-| €12 at both shops | Two number fields, then one fresh number | *What would one metre cost at Shop B?* | €2 fits an inferred €2-per-metre rate. €4 shows the student can apply B’s rule at one metre. Either answer can have several causes. For €4 ask, *When you wrote €12, how many orders did you picture?* One is consistent with doubling the total of a single order. Two suggests the student solved a different purchase. Accept “unsure” and other amounts without assigning a cause. |
+| €12 at both shops | Two initial number fields, one fresh number, a revised six-metre prediction, then an optional order-count selection | *What would one metre cost at Shop B?* | €2 fits an inferred €2-per-metre rate. Ask the student to calculate a one-metre receipt from the stated prices if their six-metre answer persists. €4 shows the student can apply B’s rule at one metre. Either answer can have several causes. After either probe answer offer a fresh six-metre entry before giving a hint, saving “revised after probe” separately. For €4 ask, *When you wrote €12, how many orders did you picture?* One is consistent with doubling the total of a single order. Two suggests the student solved a different purchase. Offer one / two / unsure. Treat this retrospective self-report as tentative. Accept other amounts without assigning a cause. |
 | The first follow-up leaves the difficulty unresolved | Guided receipt with ribbon subtotal, number of €3 fees, and total | *Build one receipt for six metres. Now build two receipts for three metres each.* | The keys are €6 + 1 × €3 = €9 for the single order and €3 + 1 × €3 = €6 on each smaller receipt. Counting fees is a hint. Record that support and invite a fresh attempt. |
 | Correct totals, then endorses “both straight lines show proportional prices” | Two numbers, then a claim selection | *Compare each price per metre at three and six metres. Which shop keeps the same rate?* | A gives 2 and 2. B gives 2 and 1.5. Endorsing a displayed claim shows recognition only. The trainer cannot infer that the student spontaneously held that belief. |
 | Only A selected | Structured reason selection or an optional written explanation | *How would you convince someone your reason works at every positive length?* | The constant rate suffices for A. A single counterexample suffices to reject B. Score the reason selection separately from the self-checked explanation. |
@@ -60,11 +62,13 @@ For a graphical argument, supply or construct the two price lines and the third 
 
 The total is 26 litres. As a follow-up, ask what doubled. The water added rose from 8 to 16 litres.
 
-> A square poster with sides of 3 cm has an area of 9 cm². The printer enlarges each side to 6 cm. What area will the enlarged poster cover?
+> A square poster has sides of 4 cm. Each side is enlarged to 8 cm. Predict the new area in cm² and the new perimeter in cm. Submit both before seeing feedback.
 
-The area is 36 cm². A sketch of four original squares explains the result. This gives a second reason why doubling an input can fail to double the output.
+Area grows from 16 to 64 cm², while perimeter grows from 16 to 32 cm. If the repeated initial number obscures the units in student testing, use 5 cm and 10 cm instead.
 
 ### Example B · Which three lengths can form a triangle?
+
+The curricular connection is triangle construction and reasoning about its feasibility (NRW G9, first stage, Geometry 3–5). The triangle inequality is the idea explored through that construction.
 
 > Hinge strips of lengths 2 and 3 at opposite ends of a base. Can their free ends meet above it? Try bases of 4, 6, 5, 1, and 0.5 units.
 
@@ -84,6 +88,8 @@ The blanks are 8 and 5. Together the cases give 2 < x < 8.
 | Minimum 1, maximum 10 | Upper bound recognised, lower bound overlooked | *Could strips of lengths 1 and 4 reach across a base of 7?* |
 | Minimum 4, maximum 10 | Correct bounds | *Write the two inequalities that any value between the bounds satisfies.* Compare the explanation with 4 + x > 7 and 4 + 7 > x. The remaining inequality holds for every positive x. |
 
+Asking for two endpoints signals that the answers form a continuous range of integers. The entries alone leave open whether the learner discovered that fact or can justify completeness.
+
 ## 4. What the browser can tell us
 
 The proposed static page checks numbers, structured receipts, and selections. It retains the first answer and help used in page memory for the current visit. Its printable summary might say “Calculated independently · recognised a valid reason after a hint · explanation self-checked.” A student can show this screen to an adult. Reloading starts a fresh session.
@@ -92,7 +98,7 @@ For explanations, invite students to write or say their reasoning **before** rev
 
 ## 5. A first student session
 
-**Topic and workload.** Choose the topic once the classroom need, preparation time, and review capacity are known. In this revision the timed AI-assisted first pass filling the appendix from the existing ribbon sketch took 25 seconds of elapsed time. That measures transcription and elaboration of prepared content. A human author’s time for a new lesson, mathematical review, German wording, implementation, and device testing remains unmeasured. For the first new topic, record minutes for each of those stages before estimating the work of a second lesson.
+**Topic and workload.** The first prototype covers percentage and interest calculations. The first and second reviewers checked the ribbon arithmetic, including the AI-drafted appendix. Track authoring, mathematical review, German-language review, implementation, and device testing separately for scheduling. Human preparation time for a new lesson remains unmeasured.
 
 **Proposed pilot.** Start with three to five students working individually. Explain the observation to each student and family, seek their agreement, and agree arrangements with the school for a school session. Record the prompt, help used, and what the student did next, without names. Keep notes outside the public repository. Offer numerical or keyboard alternatives to dragging. An adult supplies a separate revisit link on a later day and notes the interval. The page needs no persistent student identifier.
 
@@ -113,9 +119,9 @@ A small first trial can identify revisions. Estimating learning gains would requ
 | Question, goal, prerequisites | *Both shops charge €6 for three metres. What will each charge for one order of six metres?* By the end, the student can decide which price is proportional for all positive lengths and give a reason covering every length. Assume whole-number multiplication, addition, and familiarity with metres and euros. For the graph route, first offer a labelled point and practise reading its coordinates. The table and receipt route is available throughout. |
 | Representations and connecting action | Show a receipt and a labelled graph with length horizontally and price vertically. Supply the €1-per-metre ribbon-only line. At four metres, mark €4 on this line and €7 on B’s full-price line. *Which entry on the receipt accounts for the vertical gap?* Select ribbon, order fee, or total. Expected answer: order fee (€3). Provide the same two values in a keyboard-readable table. |
 | Worked and partly worked tasks | “I’m unsure” opens the three-metre receipts. A: 3 × €2 = €6. B: 3 × €1 + €3 = €6. Explain why one order attracts one fee, then ask for a prediction at six metres. For guided practice, show B’s five-metre ribbon subtotal of €5. *Complete the receipt for one order.* Inputs: number of fees and final total. Key: 1 and €8. |
-| Independent task and justification | *What does a single order of four metres cost at each shop? Which price is proportional for every length?* Check two numbers (€8, €7) and a shop selection (A). Then ask which reason establishes the claim for **every** positive length: “the prices match at three metres”, “A’s price divided by length is always €2 per metre”, or “both prices go up”. Key: second choice. This tests recognition of a reason. Accept a correctly argued scaling or origin-based explanation in an observed session. If the four-metre graph has already been shown, use seven metres (€14, €10) for the fresh check. |
+| Independent task and justification | *What does one seven-metre order cost at each shop? Which shop has a price proportional to length?* Check two amounts (€14 and €10) and a choice of A only / B only / both / neither. Offer all students the same reasons: both graphs are straight lines, each extra metre adds the same amount within each shop, only A keeps price divided by length constant, or the prices agree at three metres. The gate requires both correct prices, A only, and the constant-quotient reason without help. A checked selection establishes recognition of the argument. |
 | Feedback and route back | For €12 at both shops, use the one-metre probe in §3 before revealing a receipt. For a missing fee, compare the three-metre receipts. For duplicated fees, contrast one six-metre order (€9) with two three-metre orders (€12). Then try one eight-metre order at each shop (€16, €11). A student may ask for the example at any point. |
-| Transfer | On a separate revisit link, show the tank prediction and the square poster in §3. Accept any representation. Check the two numeric predictions (26 litres and 36 cm²). Invite a student-generated reason before displaying a sample. |
+| Transfer | On a separate revisit link, show the tank prediction and the square poster in §3. Accept any representation. Check the three numeric predictions (26 litres, 64 cm², and 32 cm). Invite a student-generated reason before displaying a sample. |
 | Evidence and self-comparison | Preserve the initial prediction for this visit. Separate unaided numbers, a recognised reason, and any explanation the student produced. After showing a sample, ask *Did I say what stays constant at A? Did I explain why my reason covers every positive length?* Record each yes/no as self-reported. An observer can note a novel valid argument even when it uses different words. |
 
 ## References
