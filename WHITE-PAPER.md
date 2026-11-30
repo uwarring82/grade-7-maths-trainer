@@ -37,7 +37,7 @@ The distinction between **representation** and **exercise** matters for authors.
 
 EEF recommendations 1–3 support checking prior knowledge, connecting representations to the mathematics, and using worked examples to compare strategies. NCETM describes varying selected features while holding others constant. Changing one feature in the strip exercise is our application of that principle. Neither source evaluates this trainer.
 
-**Prototype coverage.** The German percentage pilot checks numeric entries and selected reasons, and offers separate follow-up questions for selected errors involving reference quantities and discounts. Other wrong answers first identify a field for an unaided retry. Written and self-reported oral explanations use comparison statements. A teacher still needs to judge the explanations and whether a follow-up distinguishes the proposed causes in practice. The entry check samples comparison of percentages. Completion of that check alone gives no evidence about solving for the part or the whole. The four revisit tasks have their own link for an adult to issue later.
+**Prototype coverage.** The German percentage pilot checks numeric entries and selected reasons, and offers separate follow-up questions for selected errors involving reference quantities and discounts. Other wrong answers first identify a field for an unaided retry. Written and self-reported oral explanations use comparison statements. A teacher still needs to judge the explanations and whether a follow-up distinguishes the proposed causes in practice. The question and its diagram come first. Early practice shows a short explanation. At the end of each station, on selected diagnostic tasks, on the entry check and throughout mixed and revisit practice, students choose whether to open it. The summary distinguishes an explanation that was visible from an example a student opened. Neither observation establishes that the text was read. The entry check samples comparison of percentages. Completion of that check alone gives no evidence about solving for the part or the whole. The four revisit tasks have their own link for an adult to issue later.
 
 ## 3. Two examples for testing the framework
 
@@ -94,7 +94,7 @@ Asking for two endpoints signals that the answers form a continuous range of int
 
 ## 4. What the browser can tell us
 
-The proposed static page checks numbers, structured receipts, and selections. It retains the first answer and help used in page memory for the current visit. Its printable summary might say “Calculated independently · recognised a valid reason after a hint · explanation self-checked.” A student can show this screen to an adult. Reloading starts a fresh session.
+The proposed static page checks numbers, structured receipts, and selections. The percentage pilot keeps drafts, first and checked answers, explanations, self-assessments and help used in the current tab’s session storage. Reloading the tab restores the notebook. Its printable summary might say “Calculated independently · recognised a valid reason after a hint · explanation self-checked.” A student can show this screen to an adult. Students can print the notebook or clear it explicitly. If the browser blocks session storage, the page keeps work in memory and advises students to print before reloading.
 
 For explanations, invite students to write or say their reasoning **before** revealing an argument or checklist. Mark checklist responses as self-reported. A skipped explanation means the session yielded no evidence of that reasoning. An observer can record an argument given unprompted and distinguish it from one elicited by a follow-up.
 
@@ -104,7 +104,7 @@ For explanations, invite students to write or say their reasoning **before** rev
 
 **Proposed pilot.** Start with three to five students working individually. Explain the observation to each student and family, seek their agreement, and agree arrangements with the school for a school session. Record the prompt, help used, and what the student did next, without names. Keep notes outside the public repository. Offer numerical or keyboard alternatives to dragging. An adult supplies a separate revisit link on a later day and notes the interval. The page needs no persistent student identifier.
 
-The proposed lesson sends no answers or analytics and uses no accounts or browser storage. GitHub Pages itself records visitor IP addresses for security. Check the deployed page against the intended data handling before inviting students. [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
+Student work stays in the browser tab’s session storage. The lesson sends no answers or analytics and uses no accounts. GitHub Pages itself records visitor IP addresses for security. Check the deployed page against the intended data handling before inviting students. [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 
 | Observation that would challenge the design | Revision to try |
 | --- | --- |

@@ -15,7 +15,9 @@ Die acht Stationen enthalten 38 Aufgaben zur Prozent- und Zinsrechnung. Beim Wie
 | Zinsen & Zeit | Kapital, Zinssatz, Jahreszinsen und Endkapital bestimmen, einfache Zinsen für Monate und Tage berechnen |
 | Gemischte Aufgaben | Bezüge in neuen Situationen selbst erkennen und proportionalen Umfang von quadratisch wachsender Fläche unterscheiden |
 
-Der Kurzcheck prüft Zahlen, Auswahl und Begründung gemeinsam. Der Lernzettel hält erste Versuche, geprüfte Zwischenantworten, Hilfen und eigene Erklärungen bis zum Neuladen fest und kann gedruckt werden. Die Anwendung hat keine Konten, externen Skripte oder Analysefunktionen. GitHub Pages protokolliert Besucher-IP-Adressen für Sicherheitszwecke. [GitHub-Dokumentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
+Zu jeder Aufgabe gehört eine kurze Erklärung mit einem eigenen Beispiel. Bei den ersten Übungen ist die Erklärung sichtbar. Bei der letzten Aufgabe jeder Station, bei diagnostischen Aufgaben, im Kurzcheck und beim Wiedersehen können die Lernenden sie selbst öffnen. „Mit Kurzerklärung“ im Lernzettel bedeutet, dass der Text sichtbar war. Ob er gelesen wurde, lässt sich daraus nicht ableiten.
+
+Der Kurzcheck prüft Zahlen, Auswahl und Begründung gemeinsam. Der Lernzettel hält erste Versuche, geprüfte Zwischenantworten, Hilfen und eigene Erklärungen fest. Er bleibt beim Neuladen im selben Tab erhalten (Sitzungsspeicher) und lässt sich im Lernzettel drucken oder löschen. Bei gesperrtem Sitzungsspeicher weist die Seite darauf hin, vor dem Neuladen zu drucken. Die Anwendung hat keine Konten, externen Skripte oder Analysefunktionen. GitHub Pages protokolliert Besucher-IP-Adressen für Sicherheitszwecke. [GitHub-Dokumentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 
 ## Veröffentlichung
 

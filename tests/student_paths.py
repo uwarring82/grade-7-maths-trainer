@@ -40,7 +40,8 @@ def enter(locator, value):
 with TemporaryDirectory() as tmp, sync_playwright() as playwright:
     browser = playwright.chromium.launch(executable_path=os.getenv("CHROMIUM_EXECUTABLE"),
                                          args=["--no-sandbox"])
-    page = browser.new_page(viewport={"width": 390, "height": 844}, has_touch=True)
+    context = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True)
+    page = context.new_page()
     errors = []
     page.on("pageerror", lambda exc: errors.append(str(exc)))
     page.goto(URL)
@@ -58,8 +59,11 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
         page.locator("#solve button:not([type])").click()
 
     def reset():
-        page.once("dialog", lambda dialog: dialog.accept())
-        page.reload()
+        visit("bilanz")
+        if page.locator("#clear-work").count():
+            page.once("dialog", lambda dialog: dialog.accept())
+            page.locator("#clear-work").click()
+        assert not page.locator("tbody tr").count()
 
     examples = set()
     for i, tasks in enumerate(CASES, 1):
@@ -69,7 +73,8 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
             lesson = page.locator(".mini-lesson")
             example = page.locator("#task-example")
             assert lesson.is_visible()
-            independent = i >= 8 or (i, j) == (5, 1)
+            assert page.locator(".card > :first-child").get_attribute("class") == "prompt"
+            independent = i >= 8 or j == len(tasks) or (i, j) in {(3, 3), (5, 1), (5, 2), (6, 3)}
             assert lesson.evaluate("el => el.tagName") == ("DETAILS" if independent else "SECTION")
             assert not example.locator("p").first.is_visible()
             example.locator("summary").tap()
@@ -97,6 +102,9 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
     submit()
     assert "Angebot B" in page.locator('label[for="probe"]').inner_text()
     enter(page.locator("#probe"), 30)
+    page.reload()
+    assert page.locator("#probe").input_value() == "30"
+    assert page.locator("#reason").input_value() == "Ich vergleiche die Preisschilder."
     page.locator("#probeBtn").click()
     submit()
     assert not page.locator("#probe").count() and page.locator("#solution").is_visible()
@@ -123,19 +131,20 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
         if page.locator("#oral").count():
             page.locator("#oral").check()
         submit()
-        enter(page.locator("#probe"), "Anfangswert")
+        enter(page.locator("#probe"), "Menge vorher" if route == "8/3" else "alter Preis")
         page.locator("#probeBtn").click()
         assert "Das stimmt" in page.locator("#help").inner_text()
 
     visit("station/1/3")
     answers("7/20","7/20",35)
     submit()
-    assert "Dezimalzahl" in page.locator("#msg").inner_text()
+    assert "Zahl mit Komma" in page.locator("#msg").inner_text()
     assert not page.locator("#solution").count()
     answers("7/20","0,35",35)
     submit()
     visit("bilanz")
-    assert "nach Korrektur" in page.locator("tbody").inner_text()
+    decimal_row = page.locator("tr", has_text="Drei Schreibweisen").inner_text()
+    assert "nach Korrektur · mit Kurzerklärung" in decimal_row and "Hinweis" not in decimal_row
 
     visit("kurzcheck")
     assert not page.locator("#task-example p").first.is_visible()
@@ -170,19 +179,64 @@ with TemporaryDirectory() as tmp, sync_playwright() as playwright:
     page.keyboard.press("ArrowRight")
     assert page.locator("#angleNumber").input_value() == "162"
 
-    # A cancelled native reload keeps the notebook, a confirmed reload discards it.
+    # Guided first success and an unaided station finale have different outcomes.
+    visit("station/1/1")
+    answers(65)
+    submit()
+    visit("station/1/5")
+    answers(3, "0,3")
+    submit()
+    visit("bilanz")
+    assert "mit Kurzerklärung" in page.locator("tr", has_text="Einen Anteil schätzen").inner_text()
+    assert "selbstständig" in page.locator("tr", has_text="Promille lesen").inner_text()
+
+    def verify_scale(route):
+        visit(route)
+        page.locator("#hint").click()
+        for width in (320, 390, 960):
+            page.set_viewport_size({"width": width, "height": 844})
+            for scale in page.locator(".ruler .marks").all():
+                boxes = [label.bounding_box() for label in scale.locator("span").all()]
+                assert len(boxes) == 3
+                for left, right in zip(boxes, boxes[1:]):
+                    assert (left["x"] + left["width"] <= right["x"] or
+                            left["y"] + left["height"] <= right["y"] or
+                            right["y"] + right["height"] <= left["y"]), (route, width, boxes)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        page.set_viewport_size({"width": 390, "height": 844})
+
+    verify_scale("station/5/2")
+    verify_scale("station/8/3")
+    for amount in ("75 Liter", "75 l", "75"):
+        answers(amount, "66 Liter entsprechen 88 % der Anfangsmenge.")
+        page.locator("#oral").check()
+        submit()
+        assert page.locator(".feed.ok").is_visible()
+
     visit("bilanz")
     before = page.locator("tbody").inner_text()
-    kinds = []
-    def cancel(dialog):
-        kinds.append(dialog.type)
-        dialog.dismiss()
-    page.once("dialog", cancel)
-    page.evaluate("setTimeout(() => location.reload(), 0)")
-    page.wait_for_function("document.readyState === 'complete'")
-    assert kinds == ["beforeunload"]
+    page.reload()
+    assert page.locator("tbody").inner_text() == before
+    other = page.context.new_page()
+    other.goto(URL + "#bilanz")
+    assert not other.locator("tbody tr").count()
+    other.close()
+    page.once("dialog", lambda dialog: dialog.dismiss())
+    page.locator("#clear-work").click()
     assert page.locator("tbody").inner_text() == before
     reset()
+    page.reload()
     assert not page.locator("tbody tr").count()
+
+    blocked = browser.new_context()
+    blocked.add_init_script("Object.defineProperty(window, 'sessionStorage', {get() {throw new Error('blocked')}})")
+    no_store = blocked.new_page()
+    no_store.on("pageerror", lambda exc: errors.append(str(exc)))
+    no_store.goto(URL + "#station/1/1")
+    assert "vor dem Neuladen" in no_store.locator("#storage-note").inner_text()
+    no_store.locator("#a0").fill("65")
+    no_store.locator("#solve button").first.click()
+    assert no_store.locator(".feed.ok").is_visible()
+    blocked.close()
     assert not errors, errors
-    print("42 independent task cases, entry check and interaction regressions passed.")
+    print("42 task cases, entry check, help tracking, scales, input formats and session restore passed.")
