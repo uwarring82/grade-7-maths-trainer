@@ -1,10 +1,12 @@
 # A mathematics trainer for Grade 7
 
-**White paper · Draft 0.1 for review · 30 November 2026**
+**White paper · Draft 0.3 for review · 30 November 2026**
 
 A student calculates two prices correctly and then says both shops charge in proportion to the length bought. What should a trainer ask next? More arithmetic would give the student practice at something they have already done. Asking them to reconcile their calculations with their claim would tell us what they understand about proportionality.
 
-We propose a trainer built around such decisions. Each lesson takes up one mathematical question, introduces the ideas needed to tackle it, gives practice, and returns to the question in a new setting. A topic author supplies the mathematics and the feedback. The framework supplies a familiar path through the lesson. **The first pilot topic is open.** The two sketches below test the design against different kinds of mathematics. Either, both, or neither may feature in the eventual collection.
+We propose a trainer built around such decisions. Each lesson takes up one mathematical question, introduces the ideas needed to tackle it, gives practice, and returns to the question in a new setting. A topic author supplies the mathematics and the feedback. The framework supplies a familiar path through the lesson. **The first pilot topic is percentages and simple interest.** The German prototype is available in [the Prozentwerkstatt](docs/index.html). The two sketches below test the design against different kinds of mathematics. Either, both, or neither may feature in the eventual collection.
+
+**Proposed pilot setting.** The working assumption is a German-language lesson for Year 7 at a Gymnasium in North Rhine-Westphalia. A student works independently while an adult observes and records any intervention. The repository maintainer coordinates topic authors and reviewers. Before selecting a topic, check the school’s teaching sequence against the NRW mathematics curriculum and ask which prerequisites the class has encountered. The English prompts below are editorial copy for review. Before the observed session, have a German-speaking teacher familiar with the class review the student prompts and feedback, particularly *um*, *auf*, *Prozentwert*, and *Prozentsatz*. [NRW mathematics curriculum, Gymnasium G9, Heft 3401 (2019)](https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_m_klp_3401_2019_06_23_0.pdf)
 
 ## 1. What a student experiences
 
@@ -18,7 +20,7 @@ A topic opens with a question a student can understand before they know the form
 | Practise and justify | Solve a fresh case independently, then explain a choice, repair an argument, or construct a counterexample. | Vary a feature on purpose. Include enough routine practice for the learner who needs it and a route onward for one who is ready. |
 | Revisit | On a later visit, recognise when the idea applies and choose a representation. | Change the setting and remove cues that would give away the method. |
 
-The sequence is a recommended route. After a worked example, return the student to a fresh problem. After a well-supported first answer, let them attempt the independent task. Keep the original question within reach so students can revise their prediction and say what changed their minds.
+The sequence is a recommended route. After a worked example, return the student to a fresh problem. Anyone may try the independent task immediately. To skip the guided sequence, complete a fresh case and a checked justification item unaided. If either is difficult, offer help and a fresh attempt. Keep the original question within reach so students can revise their prediction and say what changed their minds.
 
 ## 2. What a topic author supplies
 
@@ -28,51 +30,110 @@ The sequence is a recommended route. After a worked example, return the student 
 | Representations | Two useful views and a specific action that connects them. A picture earns its place when the student can reason with it. |
 | Exercises and solutions | A worked example, a task with some steps supplied, an independent case, and a later transfer prompt. Include expected reasoning and other valid approaches. |
 | Feedback | At least one plausible wrong response, two possible explanations for it, a question that distinguishes them, and a route back to a fresh attempt. |
+| Input and self-comparison | Specify what the student enters, which parts the page checks, and two short questions for comparing an open explanation with a sample. |
 | Evidence | What a supported solution, an independent solution, and an explanation each demonstrate. Specify what the available response leaves uncertain. |
 
 The distinction between **representation** and **exercise** matters for authors. A graph is a representation. Reading a value, sketching what happens next, and using the graph to refute a claim are three exercises with different intellectual demands. Listing “graph” in the lesson plan tells the reviewer little until the author supplies the verb.
 
-The Education Endowment Foundation’s guidance for Key Stages 2 and 3 informs the use of prior knowledge, worked examples, and representations. The NCETM account of variation informs the choice to change a single feature across closely related examples. These are sources for design choices. Whether the proposed feedback helps a seventh-grader working independently is a question for the pilot. [EEF guidance](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/maths-ks-2-3) · [NCETM framework](https://www.ncetm.org.uk/teaching-for-mastery/mastery-explained/five-big-ideas-in-teaching-for-mastery/)
+EEF recommendations 1–3 support checking prior knowledge, connecting representations to the mathematics, and using worked examples to compare strategies. NCETM describes varying selected features while holding others constant. Changing one feature in the strip exercise is our application of that principle. Neither source evaluates this trainer.
+
+**Prototype coverage.** The German percentage pilot checks numeric entries and selected reasons, and offers separate follow-up questions for selected errors involving reference quantities and discounts. Other wrong answers first identify a field for an unaided retry. Written and self-reported oral explanations use comparison statements. A teacher still needs to judge the explanations and whether a follow-up distinguishes the proposed causes in practice. The question and its diagram come first. Early practice shows a short explanation. At the end of each station, on selected diagnostic tasks, on the entry check and throughout mixed and revisit practice, students choose whether to open it. The summary distinguishes an explanation that was visible from an example a student opened. Neither observation establishes that the text was read. The entry check samples comparison of percentages. When opened on its own, it recommends either foundational practice or mixed tasks. In the nine-step guided round for the first observed session, all students move from the check to the two lamps so the observer sees them tackle the same price comparison. The notebook distinguishes an explicitly skipped step from a step opened without an answer. Students can resume at the first unsolved step. Completion of that check alone gives no evidence about solving for the part or the whole. The four revisit tasks have their own link for an adult to issue later.
 
 ## 3. Two examples for testing the framework
 
 ### Example A · When does doubling the length double the price?
 
-Shop A charges €2 per metre of ribbon. Shop B charges €1 per metre plus €3 per order. Three metres cost €6 at either shop. A student predicts what **one order of six metres** will cost at each shop, then sketches the two price rules for positive order lengths. Compare Shop B’s graph with the cost of its ribbon alone. Ask, “At any positive length, how far apart are those two prices on the graph? Where does that distance appear on the receipt?”
+The curricular connection is proportional relationships, especially the constant quotient across representations (NRW G9, first stage, Functions).
 
-| Student response | Follow-up | Evidence to look for |
-| --- | --- | --- |
-| “€12 at both shops.” | “Write a receipt for one six-metre order at Shop B. How many order fees appear?” | Two €3 fees on the receipt suggest the student doubled the whole order. One €3 fee alongside a €6 ribbon charge points to the addition. If the receipt is already correct, ask what changed. If the student needs help, show the three-metre receipt and invite a fresh attempt. |
-| “€12 and €9. Both graphs are straight, so both are proportional.” | “Compare each six-metre total with its three-metre total. Which shop doubles its price? How does that fit your claim?” | The student can identify a straight-line price rule for which doubling fails. |
-| “Only Shop A is proportional.” | “Would your reason work for every positive length at Shop A?” | An argument from the constant €2 per metre extends the observation beyond one pair of orders. |
+> Shop A charges €2 per metre. Shop B charges €1 per metre plus €3 per order. Three metres cost €6 at either shop. What would **one order of six metres** cost at each?
 
-For a later transfer task, a tank starts with 10 litres and fills at 2 litres per minute. “Is the **total volume** proportional to the filling time? Would your answer change if you measured only the water added?” The distinction is observable even without a graph. After one and two minutes the totals are 12 and 14 litres, while the amounts added are 2 and 4 litres.
+Capture the two predictions before displaying any explanation choices. Keep the student’s initial response visible during the follow-up.
+
+| Response | Input | Next prompt | Interpretation and action |
+| --- | --- | --- | --- |
+| €12 at both shops | Two initial number fields, one fresh number, a revised six-metre prediction, then an optional order-count selection | *What would one metre cost at Shop B?* | €2 fits an inferred €2-per-metre rate. Ask the student to calculate a one-metre receipt from the stated prices if their six-metre answer persists. €4 shows the student can apply B’s rule at one metre. Either answer can have several causes. After either probe answer offer a fresh six-metre entry before giving a hint, saving “revised after probe” separately. For €4 ask, *When you wrote €12, how many orders did you picture?* One is consistent with doubling the total of a single order. Two suggests the student solved a different purchase. Offer one / two / unsure. Treat this retrospective self-report as tentative. Accept other amounts without assigning a cause. |
+| The first follow-up leaves the difficulty unresolved | Guided receipt with ribbon subtotal, number of €3 fees, and total | *Build one receipt for six metres. Now build two receipts for three metres each.* | The keys are €6 + 1 × €3 = €9 for the single order and €3 + 1 × €3 = €6 on each smaller receipt. Counting fees is a hint. Record that support and invite a fresh attempt. |
+| Correct totals, then endorses “both straight lines show proportional prices” | Two numbers, then a claim selection | *Compare each price per metre at three and six metres. Which shop keeps the same rate?* | A gives 2 and 2. B gives 2 and 1.5. Endorsing a displayed claim shows recognition only. The trainer cannot infer that the student spontaneously held that belief. |
+| Only A selected | Structured reason selection or an optional written explanation | *How would you convince someone your reason works at every positive length?* | The constant rate suffices for A. A single counterexample suffices to reject B. Score the reason selection separately from the self-checked explanation. |
+
+For a graphical argument, supply or construct the two price lines and the third line for ribbon alone at €1 per metre. Extend the price lines back to the price axis. A reaches €0 and B reaches €3. B’s intercept represents the fee in the pricing rule extrapolated to zero length. The shop’s policy for placing an empty order is unspecified.
+
+**Later transfer.** Present the prompts separately, without lesson headings that disclose a method. Show follow-ups after the first attempt.
+
+> A tank begins with 10 litres and gains 2 litres each minute. After four minutes it holds 18 litres. Mina predicts 36 litres after eight minutes. What do you predict?
+
+The total is 26 litres. As a follow-up, ask what doubled. The water added rose from 8 to 16 litres.
+
+> A square poster has sides of 4 cm. Each side is enlarged to 8 cm. Predict the new area in cm² and the new perimeter in cm. Submit both before seeing feedback.
+
+Area grows from 16 to 64 cm², while perimeter grows from 16 to 32 cm. If the repeated initial number obscures the units in student testing, use 5 cm and 10 cm instead.
 
 ### Example B · Which three lengths can form a triangle?
 
-Hinge a strip of length 2 at one end of a base of length 4 and a strip of length 3 at the other end. Ask the student to bring the free ends together above the base. Then change only the base, first to 5 and then to 6. With a base of 4 the strips can meet above it. At 5 they meet only when laid flat. At 6 they leave a gap. Paper strips, a drawing, or an on-screen construction can all support the comparison.
+The curricular connection is triangle construction and reasoning about its feasibility (NRW G9, first stage, Geometry 3–5). The triangle inequality is the idea explored through that construction.
 
-If a student accepts the flat case, ask them to point out the region enclosed by the sides. Then invite a rule in words and a translation into symbols. For positive lengths ordered from shortest to longest, $a \le b \le c$, a non-degenerate triangle exists exactly when $a+b>c$. The three constructions motivate the rule. A student who wants to justify it can trace the motion of the free end of one strip and ask where the other can reach it.
+> Hinge strips of lengths 2 and 3 at opposite ends of a base. Can their free ends meet above it? Try bases of 4, 6, 5, 1, and 0.5 units.
 
-An independent task reverses the problem. “Two sides are 4 and 7 units. Find **all whole-number** lengths for the third side. How do you know your list is complete?” The endpoints matter at both ends of the interval. The third side must exceed 3 and be less than 11, giving 4 through 10 inclusive. This case tests whether an author can accommodate construction, a boundary case, and an argument for completeness.
+“I’m unsure” opens the base-4 construction with one hinge positioned. Join the free ends, then predict before changing the base. At 6 a gap remains. At 0.5 even the farthest tip of the shorter strip lies within 2.5 units of the longer strip’s hinge. Settle the two flat cases by exact length: 2 + 3 = 5 and 1 + 2 = 3. A thin sliver caused by hinge play can be misleading.
 
-## 4. Interpreting answers and offering help
+The two views are the construction and the inequality. Paper, drawing, and screen are alternative media for the construction. The longest side must be shorter than the other two together. For positive lengths sorted as *a ≤ b ≤ c*, the criterion is *a + b > c*.
 
-Record the level of support alongside the mathematical action for the current session. “Calculated independently, explained after a hint” conveys more to a student or teacher than a single topic score. A correct choice can prompt a brief request for evidence. An unexpected answer can prompt a smaller question. A learner who asks for an example should get one immediately and a fresh chance to apply it.
+> Guided case: two sides measure 3 and 5. If the third side is longest, it must be shorter than __. If 5 is longest or tied for longest, 3 plus the third side must exceed __. Which lengths work?
 
-A first browser version can check numbers, selections, and relationships that the author has specified. For an explanation with several valid wordings, show a sample argument after the attempt and ask the student to compare the mathematical reasons. During the pilot an observer can ask the student to explain aloud. A self-comparison provides a different kind of evidence from an independently checked answer.
+The blanks are 8 and 5. Together the cases give 2 < x < 8.
 
-## 5. From the paper to a first student session
+> Independent case: two sides measure 4 and 7. Enter the smallest and largest whole-number lengths possible for the third. How do you know every length in between works?
 
-Choose the first topic when the classroom need, authoring time, and available review time are known. The selection question is whether we can prepare a mathematically checked introduction, useful feedback, and an independent task in time for students to try it. One well-developed lesson is enough for a first session.
+| Input | Possible reading | Next prompt |
+| --- | --- | --- |
+| Minimum 3, maximum 11 | Both flat boundaries included | *At either endpoint, which side equals the sum of the other two?* |
+| Minimum 1, maximum 10 | Upper bound recognised, lower bound overlooked | *Could strips of lengths 1 and 4 reach across a base of 7?* |
+| Minimum 4, maximum 10 | Correct bounds | *Write the two inequalities that any value between the bounds satisfies.* Compare the explanation with 4 + x > 7 and 4 + 7 > x. The remaining inequality holds for every positive x. |
 
-A small static lesson on GitHub Pages would let a student follow a direct link, start without an account, and work on a phone, tablet, or computer. Supply a keyboard or numerical alternative to dragging wherever a construction requires it. Keep public repository discussion about the materials. An observer can take anonymous notes outside the repository about where a prompt helped or a control got in the way.
+Asking for two endpoints signals that the answers form a continuous range of integers. The entries alone leave open whether the learner discovered that fact or can justify completeness.
 
-At the first session, invite a student to attempt the opening question, use help when they wish, and try the independent case. Note the exact prompt where they needed an adult, the help they used, and the reasoning they could give afterward. If a student understands the mathematics but cannot operate the task, revise the interface. If they can operate it but repeat the original reasoning after a hint, revise the hint or the underlying example. A later return to the transfer prompt can test what the student recalls. A small first trial can identify revisions. Estimating learning gains would require a separate evaluation.
+## 4. What the browser can tell us
 
-## Questions for the first review
+The proposed static page checks numbers, structured receipts, and selections. The percentage pilot keeps drafts, first and checked answers, explanations, self-assessments and help used in the current tab’s session storage. Reloading the tab restores the notebook. Its printable summary might say “Calculated independently · recognised a valid reason after a hint · explanation self-checked.” A student can show this screen to an adult. Students can print the notebook or clear it explicitly. If the browser blocks session storage, the page keeps work in memory and advises students to print before reloading.
 
-1. Pick one response in either example that could have two different causes. Would the follow-up actually distinguish them? Suggest a better question if needed.
-2. Trace the route of a student encountering the idea for the first time and one who already understands it. Where would either learner get stuck or spend time unnecessarily?
-3. Try the authoring table on a topic of your choice. Which field would be hard to fill, and which missing field would change what students see?
-4. Which observation from a first student session would most strongly challenge this design? Identify one revision worth making before choosing the pilot topic.
+For explanations, invite students to write or say their reasoning **before** revealing an argument or checklist. Mark checklist responses as self-reported. A skipped explanation means the session yielded no evidence of that reasoning. An observer can record an argument given unprompted and distinguish it from one elicited by a follow-up.
+
+## 5. A first student session
+
+**Topic and workload.** The first prototype covers percentage and interest calculations. The first and second reviewers checked the ribbon arithmetic, including the AI-drafted appendix. Track authoring, mathematical review, German-language review, implementation, and device testing separately for scheduling. Human preparation time for a new lesson remains unmeasured.
+
+**Proposed pilot.** Start with three to five students working individually. Explain the observation to each student and family, seek their agreement, and agree arrangements with the school for a school session. Record the prompt, help used, and what the student did next, without names. Keep notes outside the public repository. Offer numerical or keyboard alternatives to dragging. An adult supplies a separate revisit link on a later day and notes the interval. The page needs no persistent student identifier.
+
+Student work stays in the browser tab’s session storage. The lesson sends no answers or analytics and uses no accounts. GitHub Pages itself records visitor IP addresses for security. Check the deployed page against the intended data handling before inviting students. [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
+
+| Observation that would challenge the design | Revision to try |
+| --- | --- |
+| Students skip explaining when the observer stays silent, but readily explain aloud afterward. | Shorten the prompt and offer a diagram or sentence starter. Compare spontaneous and prompted reasoning on the next task. |
+| A student fixes the receipt after a hint, then again doubles the entire tank volume. | Revisit the relation between the initial amount and the amount added. Try a fresh context before concluding the idea transferred. |
+| A student explains the geometry correctly on paper but cannot enter the same answer on the device. | Revise the controls and test the same mathematical task again. |
+
+A small first trial can identify revisions. Estimating learning gains would require a separate evaluation.
+
+## Appendix · Completed author sheet for the ribbon example
+
+| Authoring field | Material for this lesson |
+| --- | --- |
+| Question, goal, prerequisites | *Both shops charge €6 for three metres. What will each charge for one order of six metres?* By the end, the student can decide which price is proportional for all positive lengths and give a reason covering every length. Assume whole-number multiplication, addition, and familiarity with metres and euros. For the graph route, first offer a labelled point and practise reading its coordinates. The table and receipt route is available throughout. |
+| Representations and connecting action | Show a receipt and a labelled graph with length horizontally and price vertically. Supply the €1-per-metre ribbon-only line. At four metres, mark €4 on this line and €7 on B’s full-price line. *Which entry on the receipt accounts for the vertical gap?* Select ribbon, order fee, or total. Expected answer: order fee (€3). Provide the same two values in a keyboard-readable table. |
+| Worked and partly worked tasks | “I’m unsure” opens the three-metre receipts. A: 3 × €2 = €6. B: 3 × €1 + €3 = €6. Explain why one order attracts one fee, then ask for a prediction at six metres. For guided practice, show B’s five-metre ribbon subtotal of €5. *Complete the receipt for one order.* Inputs: number of fees and final total. Key: 1 and €8. |
+| Independent task and justification | *What does one seven-metre order cost at each shop? Which shop has a price proportional to length?* Check two amounts (€14 and €10) and a choice of A only / B only / both / neither. Offer all students the same reasons: both graphs are straight lines, each extra metre adds the same amount within each shop, only A keeps price divided by length constant, or the prices agree at three metres. The gate requires both correct prices, A only, and the constant-quotient reason without help. A checked selection establishes recognition of the argument. |
+| Feedback and route back | For €12 at both shops, use the one-metre probe in §3 before revealing a receipt. For a missing fee, compare the three-metre receipts. For duplicated fees, contrast one six-metre order (€9) with two three-metre orders (€12). Then try one eight-metre order at each shop (€16, €11). A student may ask for the example at any point. |
+| Transfer | On a separate revisit link, show the tank prediction and the square poster in §3. Accept any representation. Check the three numeric predictions (26 litres, 64 cm², and 32 cm). Invite a student-generated reason before displaying a sample. |
+| Evidence and self-comparison | Preserve the initial prediction for this visit. Separate unaided numbers, a recognised reason, and any explanation the student produced. After showing a sample, ask *Did I say what stays constant at A? Did I explain why my reason covers every positive length?* Record each yes/no as self-reported. An observer can note a novel valid argument even when it uses different words. |
+
+## References
+
+- Education Endowment Foundation (2017). *Improving Mathematics in Key Stages 2 and 3*, first edition, recommendations 1–3. Accessed 30 November 2026. [Report and recommendations](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/maths-ks-2-3)
+- National Centre for Excellence in the Teaching of Mathematics. *Five Big Ideas in Teaching for Mastery*, web edition, sections on representation and variation. Framework first published in 2017. Accessed 30 November 2026. [NCETM framework](https://www.ncetm.org.uk/teaching-for-mastery/mastery-explained/five-big-ideas-in-teaching-for-mastery/)
+
+## Questions for the next review
+
+1. Walk through a €12/€12 answer followed by €4. Where would a browser still need to record uncertainty?
+2. Try the independent route and the “I’m unsure” route using the appendix. Could either student pass simply by copying an answer already displayed?
+3. Fill the author sheet for an unrelated topic and time it. Which field takes the most judgement?
+4. Which observed student action would lead you to change the framework before expanding it?
